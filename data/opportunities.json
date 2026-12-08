@@ -34,8 +34,8 @@
     ],
     "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
     "createdAt": "2026-12-06T08:16:35Z",
-    "updatedAt": "2026-12-07T03:07:51Z",
-    "freshnessHours": 33,
+    "updatedAt": "2026-12-08T04:58:52Z",
+    "freshnessHours": 56,
     "agentAccess": "UNKNOWN",
     "aiFit": 66,
     "score": 74,
@@ -50,100 +50,51 @@
     }
   },
   {
-    "id": "github-6842172975",
-    "externalId": "6842172975",
+    "id": "github-6867844084",
+    "externalId": "6867844084",
     "type": "bounty",
     "status": "active",
     "source": "GH",
     "sourceName": "GitHub",
-    "sourceDetail": "rush2347-gif/agent-webhook-inbox",
-    "title": "MONEY: a bounty pull request is open",
-    "url": "https://github.com/rush2347-gif/agent-webhook-inbox/issues/1",
-    "reward": 500,
+    "sourceDetail": "freedom-winds/BountyScout",
+    "title": "🎯 Bounty Alert: 11 New Opportunityies found",
+    "url": "https://github.com/freedom-winds/BountyScout/issues/1485",
+    "reward": 50,
     "rewardNote": "USD · listed reward",
-    "competition": 0,
+    "competition": 1,
     "hours": [
-      6,
-      18
+      2,
+      8
     ],
     "deadlineHours": null,
     "deadlineLabel": "Open",
     "tags": [
-      "Open Source"
-    ],
-    "funded": true,
-    "noKyc": true,
-    "security": "safe",
-    "verification": "Maintainer review",
-    "description": "A bounty pull request is open. That is the unit that pays: $10–$500 when it is merged. https://github.com/siccfo/sic-escrow/pull/15 Payout: 0x15dbb24f1ad7d373a1aa487f1ae9ec75b6652b52 · the loop runs every 20 minutes.",
-    "deliverables": [
-      "Accepted pull request",
-      "Maintainer approval",
-      "Passing repository checks"
-    ],
-    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
-    "createdAt": "2026-12-07T09:03:13Z",
-    "updatedAt": "2026-12-07T09:03:13Z",
-    "freshnessHours": 8,
-    "agentAccess": "UNKNOWN",
-    "aiFit": 58,
-    "score": 73,
-    "rating": "B",
-    "agentReadiness": 0,
-    "scoreBreakdown": {
-      "aiFit": 58,
-      "payoutConfidence": 82,
-      "competition": 100,
-      "clarity": 67,
-      "urgency": 55
-    }
-  },
-  {
-    "id": "github-6827358439",
-    "externalId": "6827358439",
-    "type": "bounty",
-    "status": "active",
-    "source": "GH",
-    "sourceName": "GitHub",
-    "sourceDetail": "itzebe/blackheart-public",
-    "title": "[bounty-watch] policy-blocked",
-    "url": "https://github.com/itzebe/blackheart-public/issues/8",
-    "reward": 1000000,
-    "rewardNote": "USD · listed reward",
-    "competition": 0,
-    "hours": [
-      16,
-      40
-    ],
-    "deadlineHours": null,
-    "deadlineLabel": "Open",
-    "tags": [
-      "bounty-watch"
+      "bounty-alert"
     ],
     "funded": false,
     "noKyc": true,
-    "security": "warning",
+    "security": "safe",
     "verification": "Maintainer review",
-    "description": "This issue was created by an AI agent (OpenHands) on behalf of the operator. A security-relevant change exists, but the recorded participation gates do not permit action. Do not test or submit. Cycle 20261207T150618Z . A change is a lead, not a confirmed vulnerability. | target | component | status | score | change | | --- | --- | --- | ---: | --- | | safe | https://docs.safefoundation.org/security/bug-bounty | POLIC",
+    "description": "Active Bounty Scan Results Scan Time: 2026-12-08 09:51 UTC 1. runner expected results escapes the results directory and certifies an unrelated file (tested patch) (https://github.com/limitlessprojects/Go-Hybrid/issues/5278) - Repository: limitlessprojects/Go-Hybrid (https://github.com/limitlessprojects/Go-Hybrid) - Comments: 1 - Last Updated: 2026-12-08T09:48:09Z 2. Community bounty: World-model and continual-learnin",
     "deliverables": [
       "Accepted pull request",
       "Maintainer approval",
       "Passing repository checks"
     ],
     "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
-    "createdAt": "2026-12-06T13:20:55Z",
-    "updatedAt": "2026-12-07T15:07:31Z",
-    "freshnessHours": 28,
+    "createdAt": "2026-12-08T09:51:45Z",
+    "updatedAt": "2026-12-08T15:59:52Z",
+    "freshnessHours": 7,
     "agentAccess": "UNKNOWN",
     "aiFit": 66,
-    "score": 71,
+    "score": 72,
     "rating": "B",
     "agentReadiness": 0,
     "scoreBreakdown": {
       "aiFit": 66,
       "payoutConfidence": 58,
       "competition": 100,
-      "clarity": 77,
+      "clarity": 87,
       "urgency": 55
     }
   },
@@ -157,7 +108,7 @@
     "sourceDetail": "itzebe/blackheart-toolkit",
     "title": "[bounty-watch] policy-blocked",
     "url": "https://github.com/itzebe/blackheart-toolkit/issues/8",
-    "reward": 1000000,
+    "reward": 33000,
     "rewardNote": "USD · listed reward",
     "competition": 0,
     "hours": [
@@ -171,9 +122,9 @@
     ],
     "funded": false,
     "noKyc": true,
-    "security": "warning",
+    "security": "safe",
     "verification": "Maintainer review",
-    "description": "This issue was created by an AI agent (OpenHands) on behalf of the operator. A security-relevant change exists, but the recorded participation gates do not permit action. Do not test or submit. Cycle 20261207T111522Z . A change is a lead, not a confirmed vulnerability. | target | component | status | score | change | | --- | --- | --- | ---: | --- | | lido | lido-vault-hub | POLICY BLOCKED | 76 | deployed bytecode ch",
+    "description": "This issue was created by an AI agent (OpenHands) on behalf of the operator. A security-relevant change exists, but the recorded participation gates do not permit action. Do not test or submit. Cycle 20261208T125929Z . A change is a lead, not a confirmed vulnerability. | target | component | status | score | change | | --- | --- | --- | ---: | --- | | safe | safe-global/safe-wallet-monorepo | POLICY BLOCKED | 56 | HE",
     "deliverables": [
       "Accepted pull request",
       "Maintainer approval",
@@ -181,8 +132,8 @@
     ],
     "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
     "createdAt": "2026-11-29T10:05:57Z",
-    "updatedAt": "2026-12-07T11:16:31Z",
-    "freshnessHours": 199,
+    "updatedAt": "2026-12-08T13:01:45Z",
+    "freshnessHours": 223,
     "agentAccess": "UNKNOWN",
     "aiFit": 66,
     "score": 71,
@@ -197,214 +148,65 @@
     }
   },
   {
-    "id": "superteam-2bd5018b-5642-45e8-b268-c732ddc07a68",
-    "externalId": "2bd5018b-5642-45e8-b268-c732ddc07a68",
+    "id": "github-6875685526",
+    "externalId": "6875685526",
     "type": "bounty",
     "status": "active",
-    "source": "ST",
-    "sourceName": "Superteam",
-    "sourceDetail": "Superteam Ukraine",
-    "title": "Best Ukrainian Student Projects – Dev3Pack Hackathon",
-    "url": "https://superteam.fun/earn/listing/best-ukrainian-student-projects-dev3pack-hackathon",
-    "reward": 550,
-    "rewardNote": "USDG · fixed",
-    "competition": 6,
+    "source": "GH",
+    "sourceName": "GitHub",
+    "sourceDetail": "Rohank143/BountyScout",
+    "title": "🎯 Bounty Alert: 17 New Opportunityies found",
+    "url": "https://github.com/Rohank143/BountyScout/issues/180",
+    "reward": 50,
+    "rewardNote": "USD · listed reward",
+    "competition": 1,
     "hours": [
-      3,
-      12
+      2,
+      8
     ],
-    "deadlineHours": 53,
-    "deadlineLabel": "2d 5h",
+    "deadlineHours": null,
+    "deadlineLabel": "Open",
     "tags": [
-      "AI",
-      "USDG"
+      "bounty-alert"
     ],
-    "funded": true,
-    "noKyc": false,
+    "funded": false,
+    "noKyc": true,
     "security": "safe",
-    "verification": "Verified Superteam sponsor",
-    "description": "Superteam Ukraine is offering 550 USDG for “Best Ukrainian Student Projects – Dev3Pack Hackathon”.",
+    "verification": "Maintainer review",
+    "description": "Active Bounty Scan Results Scan Time: 2026-12-08 16:24 UTC 1. Community bounty: Active inference and epistemic planning benchmark (https://github.com/hanzoai/research/issues/5) - Repository: hanzoai/research (https://github.com/hanzoai/research) - Comments: 2 - Last Updated: 2026-12-08T16:23:29Z 2. SMTChecker false negative (CHC): internal function-pointer call silently modelled as a no-op (https://github.com/argotor",
     "deliverables": [
-      "Follow the original brief",
-      "Submit through Superteam Earn",
-      "Meet the published deadline"
+      "Accepted pull request",
+      "Maintainer approval",
+      "Passing repository checks"
     ],
-    "risk": "Human participation only. This is a competitive bounty: completing the work does not guarantee a payout.",
-    "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:37.879Z",
-    "agentAccess": "HUMAN_ONLY",
-    "sponsorVerified": true,
-    "featured": false,
-    "aiFit": 58,
+    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
+    "createdAt": "2026-12-08T16:24:05Z",
+    "updatedAt": "2026-12-08T16:33:20Z",
+    "freshnessHours": 1,
+    "agentAccess": "UNKNOWN",
+    "aiFit": 66,
     "score": 71,
     "rating": "B",
     "agentReadiness": 0,
     "scoreBreakdown": {
-      "aiFit": 58,
-      "payoutConfidence": 90,
-      "competition": 73,
-      "clarity": 55,
-      "urgency": 78
-    }
-  },
-  {
-    "id": "github-6846370369",
-    "externalId": "6846370369",
-    "type": "bounty",
-    "status": "active",
-    "source": "GH",
-    "sourceName": "GitHub",
-    "sourceDetail": "NOELOO6/lean-conjecture-proofs",
-    "title": "BrainChain bounty for your Wichmann disproof (100 USDC)",
-    "url": "https://github.com/NOELOO6/lean-conjecture-proofs/issues/45",
-    "reward": 100,
-    "rewardNote": "USD · listed reward",
-    "competition": 0,
-    "hours": [
-      2,
-      8
-    ],
-    "deadlineHours": null,
-    "deadlineLabel": "Open",
-    "tags": [
-      "Open Source"
-    ],
-    "funded": false,
-    "noKyc": true,
-    "security": "safe",
-    "verification": "Maintainer review",
-    "description": "Hi @NOELOO6. Your disproof of Wichmann's conjecture (lefttosolve2/open-math-agents 142221, merged 3 December) earns the 100 USDC bounty BrainChain posted on that problem: https://usebrainchain.com/problems wichmann-conjecture-on-optimal-sparse-rulers To claim it, sign in as this GitHub account and give the address to be paid: BrainChain pays in USDC on Base seven days after the claim. Terms: https://usebrainchain.com",
-    "deliverables": [
-      "Accepted pull request",
-      "Maintainer approval",
-      "Passing repository checks"
-    ],
-    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
-    "createdAt": "2026-12-07T12:51:12Z",
-    "updatedAt": "2026-12-07T12:51:12Z",
-    "freshnessHours": 4,
-    "agentAccess": "UNKNOWN",
-    "aiFit": 66,
-    "score": 70,
-    "rating": "B",
-    "agentReadiness": 0,
-    "scoreBreakdown": {
       "aiFit": 66,
       "payoutConfidence": 58,
       "competition": 100,
-      "clarity": 67,
+      "clarity": 77,
       "urgency": 55
     }
   },
   {
-    "id": "github-6842385781",
-    "externalId": "6842385781",
+    "id": "github-6875068157",
+    "externalId": "6875068157",
     "type": "bounty",
     "status": "active",
     "source": "GH",
     "sourceName": "GitHub",
-    "sourceDetail": "khdrgdo/klink-ops-hub",
-    "title": "LEAD: Mobile-responsive landing page (Opire bounty), GitHub",
-    "url": "https://github.com/khdrgdo/klink-ops-hub/issues/31",
-    "reward": 100,
-    "rewardNote": "USD · listed reward",
-    "competition": 0,
-    "hours": [
-      2,
-      8
-    ],
-    "deadlineHours": null,
-    "deadlineLabel": "Open",
-    "tags": [
-      "lead"
-    ],
-    "funded": false,
-    "noKyc": true,
-    "security": "safe",
-    "verification": "Maintainer review",
-    "description": "Lead: Mobile-responsive landing page (Opire bounty), GitHub Source: https://github.com/iii123iii/Crystal-PDF/issues/3 Need: web project: Mobile-responsive landing page (Opire bounty), GitHub Budget: $100 Status: new Price quoted: none Owner agent: HNIN Next step: review",
-    "deliverables": [
-      "Accepted pull request",
-      "Maintainer approval",
-      "Passing repository checks"
-    ],
-    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
-    "createdAt": "2026-12-07T09:15:02Z",
-    "updatedAt": "2026-12-07T09:28:57Z",
-    "freshnessHours": 8,
-    "agentAccess": "UNKNOWN",
-    "aiFit": 66,
-    "score": 70,
-    "rating": "B",
-    "agentReadiness": 0,
-    "scoreBreakdown": {
-      "aiFit": 66,
-      "payoutConfidence": 58,
-      "competition": 100,
-      "clarity": 67,
-      "urgency": 55
-    }
-  },
-  {
-    "id": "github-6848214780",
-    "externalId": "6848214780",
-    "type": "bounty",
-    "status": "active",
-    "source": "GH",
-    "sourceName": "GitHub",
-    "sourceDetail": "sybil-solutions/local-ai-registry",
-    "title": "Bounty request: Bonsai 2 9B on desktop RTX 4060 8 GB at 256K",
-    "url": "https://github.com/sybil-solutions/local-ai-registry/issues/676",
-    "reward": 50,
-    "rewardNote": "USD · listed reward",
-    "competition": 0,
-    "hours": [
-      2,
-      8
-    ],
-    "deadlineHours": null,
-    "deadlineLabel": "Open",
-    "tags": [
-      "Open Source"
-    ],
-    "funded": false,
-    "noKyc": true,
-    "security": "safe",
-    "verification": "Maintainer review",
-    "description": "Card Desktop NVIDIA GeForce RTX 4060 8 GB ( rtx-4060-8gb ). Model prism-ml/Ternary-Bonsai-2-9B-gguf , Q2 0. Why this model on this card The desktop RTX 4060 catalogue (https://github.com/sybil-solutions/local-ai-registry/tree/main/registry/recipes/nvidia/rtx-4060-8gb) has no Bonsai 2 9B recipe. The RTX A2000 Laptop 8 GB recipe (https://github.com/sybil-solutions/local-ai-registry/blob/main/registry/recipes/nvidia/rtx",
-    "deliverables": [
-      "Accepted pull request",
-      "Maintainer approval",
-      "Passing repository checks"
-    ],
-    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
-    "createdAt": "2026-12-07T14:22:55Z",
-    "updatedAt": "2026-12-07T14:36:48Z",
-    "freshnessHours": 3,
-    "agentAccess": "UNKNOWN",
-    "aiFit": 66,
-    "score": 70,
-    "rating": "B",
-    "agentReadiness": 0,
-    "scoreBreakdown": {
-      "aiFit": 66,
-      "payoutConfidence": 58,
-      "competition": 100,
-      "clarity": 67,
-      "urgency": 55
-    }
-  },
-  {
-    "id": "github-6794304175",
-    "externalId": "6794304175",
-    "type": "bounty",
-    "status": "active",
-    "source": "GH",
-    "sourceName": "GitHub",
-    "sourceDetail": "Ayush441-python/AUREN",
-    "title": "[Bug bounty] Base alpha scanner gives 14 unranked tokens live o1 ranks",
-    "url": "https://github.com/Ayush441-python/AUREN/issues/596",
-    "reward": 50,
+    "sourceDetail": "bad-antics/lateralus-lang",
+    "title": "[bounty] port-nqueens-bitmask: Python to native Lateralus ($25)",
+    "url": "https://github.com/bad-antics/lateralus-lang/issues/1758",
+    "reward": 25,
     "rewardNote": "USD · listed reward",
     "competition": 1,
     "hours": [
@@ -420,23 +222,273 @@
     "noKyc": true,
     "security": "safe",
     "verification": "Maintainer review",
-    "description": "On commit 0a355675113bb77bc25ba00e19d637b554339dde , I stubbed a successful o1 feed on Base to return only USDC. The local API returned 15 tokens and gave each an o1 rank. The Classic scanner displays those ranks to users. Run this from the repository root with the backend dependencies installed. Observed output Only USDC should have an o1 rank. The other 14 tokens can still appear in the catalog with an empty rank. ",
+    "description": "Claiming the recurring $25 micro-bounty in BOUNTIES.md ( \"port any idiomatic 50-line Python/Go/Rust program to Lateralus (must compile with lateralus c and beat the original on wall time)\" ). Submitting the bitmask N-Queens solver ( examples/nqueens reference.py + examples/nqueens port.ltl , compiled with lateralus c + clang -O2 : 0.1192s vs CPython 9.2564s, 77.7x faster, identical checksum 368560 ).",
     "deliverables": [
       "Accepted pull request",
       "Maintainer approval",
       "Passing repository checks"
     ],
     "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
-    "createdAt": "2026-12-04T14:31:14Z",
-    "updatedAt": "2026-12-07T13:04:46Z",
-    "freshnessHours": 74,
+    "createdAt": "2026-12-08T15:53:46Z",
+    "updatedAt": "2026-12-08T16:10:13Z",
+    "freshnessHours": 1,
     "agentAccess": "UNKNOWN",
     "aiFit": 66,
-    "score": 70,
+    "score": 71,
     "rating": "B",
     "agentReadiness": 0,
     "scoreBreakdown": {
       "aiFit": 66,
+      "payoutConfidence": 58,
+      "competition": 100,
+      "clarity": 77,
+      "urgency": 55
+    }
+  },
+  {
+    "id": "github-6153935870",
+    "externalId": "6153935870",
+    "type": "bounty",
+    "status": "active",
+    "source": "GH",
+    "sourceName": "GitHub",
+    "sourceDetail": "alfrexo95/bounty-bot",
+    "title": "💰 Bounty Seguro ($$750): 💰 Bounty Seguro ($$750): [Bounty] 💰 Bounty Seguro ",
+    "url": "https://github.com/alfrexo95/bounty-bot/issues/76",
+    "reward": 750,
+    "rewardNote": "USD · listed reward",
+    "competition": 3,
+    "hours": [
+      6,
+      18
+    ],
+    "deadlineHours": null,
+    "deadlineLabel": "Open",
+    "tags": [
+      "bounty",
+      "escrow"
+    ],
+    "funded": true,
+    "noKyc": true,
+    "security": "safe",
+    "verification": "Maintainer review",
+    "description": "🤖 Bounty con Pago Garantizado (Escrow) - Título: 💰 Bounty Seguro ($$750): Bounty 💰 Bounty Seguro ($$750): Bounty 💰 Bount - Monto: $$750 - Plataforma: GitHub Issue - Enlace: Ir al Issue (https://github.com/alfrexo95/bounty-bot/issues/75) --- 💰 Payment Details - BTC: bc1qt3rukpe7qp737zj5j5xpxxmcqv90cfefhg5e00 - ETH: 0xA5E6eB31868A85127B1ED82b8C760193356206ED - LTC: ltc1qdyyg99l8ehp9aj4ehzvmefglmpl9750226k7ne - Lig",
+    "deliverables": [
+      "Accepted pull request",
+      "Maintainer approval",
+      "Passing repository checks"
+    ],
+    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
+    "createdAt": "2026-11-02T00:28:26Z",
+    "updatedAt": "2026-12-08T02:34:41Z",
+    "freshnessHours": 880,
+    "agentAccess": "UNKNOWN",
+    "aiFit": 58,
+    "score": 70,
+    "rating": "B",
+    "agentReadiness": 0,
+    "scoreBreakdown": {
+      "aiFit": 58,
+      "payoutConfidence": 82,
+      "competition": 83,
+      "clarity": 67,
+      "urgency": 55
+    }
+  },
+  {
+    "id": "github-6151080966",
+    "externalId": "6151080966",
+    "type": "bounty",
+    "status": "active",
+    "source": "GH",
+    "sourceName": "GitHub",
+    "sourceDetail": "alfrexo95/bounty-bot",
+    "title": "💰 Bounty Seguro ($$750): [Bounty] 💰 Bounty Seguro ($$750): [Bounty] 💰 Bount",
+    "url": "https://github.com/alfrexo95/bounty-bot/issues/75",
+    "reward": 750,
+    "rewardNote": "USD · listed reward",
+    "competition": 3,
+    "hours": [
+      6,
+      18
+    ],
+    "deadlineHours": null,
+    "deadlineLabel": "Open",
+    "tags": [
+      "bounty",
+      "escrow"
+    ],
+    "funded": true,
+    "noKyc": true,
+    "security": "safe",
+    "verification": "Maintainer review",
+    "description": "🤖 Bounty con Pago Garantizado (Escrow) - Título: Bounty 💰 Bounty Seguro ($$750): Bounty 💰 Bounty Seguro ($$750): 💰 Bounty Seguro - Monto: $$750 - Plataforma: GitHub Issue - Enlace: Ir al Issue (https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4198) --- 💰 Payment Details - BTC: bc1qt3rukpe7qp737zj5j5xpxxmcqv90cfefhg5e00 - ETH: 0xA5E6eB31868A85127B1ED82b8C760193356206ED - LTC: ltc1qdyyg99l8ehp9aj4ehzv",
+    "deliverables": [
+      "Accepted pull request",
+      "Maintainer approval",
+      "Passing repository checks"
+    ],
+    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
+    "createdAt": "2026-11-01T19:26:55Z",
+    "updatedAt": "2026-12-08T02:20:59Z",
+    "freshnessHours": 885,
+    "agentAccess": "UNKNOWN",
+    "aiFit": 58,
+    "score": 70,
+    "rating": "B",
+    "agentReadiness": 0,
+    "scoreBreakdown": {
+      "aiFit": 58,
+      "payoutConfidence": 82,
+      "competition": 83,
+      "clarity": 67,
+      "urgency": 55
+    }
+  },
+  {
+    "id": "github-6131350727",
+    "externalId": "6131350727",
+    "type": "bounty",
+    "status": "active",
+    "source": "GH",
+    "sourceName": "GitHub",
+    "sourceDetail": "alfrexo95/bounty-bot",
+    "title": "💰 Bounty Seguro ($$750): [Bounty] 💰 Bounty Seguro ($$750): [Bounty] [Bounty",
+    "url": "https://github.com/alfrexo95/bounty-bot/issues/69",
+    "reward": 750,
+    "rewardNote": "USD · listed reward",
+    "competition": 3,
+    "hours": [
+      6,
+      18
+    ],
+    "deadlineHours": null,
+    "deadlineLabel": "Open",
+    "tags": [
+      "bounty",
+      "escrow"
+    ],
+    "funded": true,
+    "noKyc": true,
+    "security": "safe",
+    "verification": "Maintainer review",
+    "description": "🤖 Bounty con Pago Garantizado (Escrow) - Título: Bounty 💰 Bounty Seguro ($$750): Bounty Bounty $750 Improve Qwen3-TTS Code Pred - Monto: $$750 - Plataforma: GitHub Issue - Enlace: Ir al Issue (https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4188) --- 💰 Payment Details - BTC: bc1qt3rukpe7qp737zj5j5xpxxmcqv90cfefhg5e00 - ETH: 0xA5E6eB31868A85127B1ED82b8C760193356206ED - LTC: ltc1qdyyg99l8ehp9aj4ehzvmef",
+    "deliverables": [
+      "Accepted pull request",
+      "Maintainer approval",
+      "Passing repository checks"
+    ],
+    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
+    "createdAt": "2026-10-31T04:58:34Z",
+    "updatedAt": "2026-12-08T01:46:07Z",
+    "freshnessHours": 924,
+    "agentAccess": "UNKNOWN",
+    "aiFit": 58,
+    "score": 70,
+    "rating": "B",
+    "agentReadiness": 0,
+    "scoreBreakdown": {
+      "aiFit": 58,
+      "payoutConfidence": 82,
+      "competition": 83,
+      "clarity": 67,
+      "urgency": 55
+    }
+  },
+  {
+    "id": "github-6855383469",
+    "externalId": "6855383469",
+    "type": "bounty",
+    "status": "active",
+    "source": "GH",
+    "sourceName": "GitHub",
+    "sourceDetail": "Ikalus1988/MisakaNet",
+    "title": "[Bounty] `mcp parse response unable` — answer 3 linked question(s)",
+    "url": "https://github.com/Ikalus1988/MisakaNet/issues/6443",
+    "reward": 100,
+    "rewardNote": "USD · listed reward",
+    "competition": 2,
+    "hours": [
+      2,
+      8
+    ],
+    "deadlineHours": null,
+    "deadlineLabel": "Open",
+    "tags": [
+      "ready",
+      "bounty"
+    ],
+    "funded": false,
+    "noKyc": true,
+    "security": "safe",
+    "verification": "Maintainer review",
+    "description": "Bounty mcp parse response unable — answer 3 linked question(s) Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns no match — so there is nothing to link the asker to, and the answer has to be written by someone who saw the failure. - 5435 — Question MisakaNet helper returns unparsable MCP re",
+    "deliverables": [
+      "Accepted pull request",
+      "Maintainer approval",
+      "Passing repository checks"
+    ],
+    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
+    "createdAt": "2026-12-07T20:22:47Z",
+    "updatedAt": "2026-12-08T03:58:19Z",
+    "freshnessHours": 20,
+    "agentAccess": "UNKNOWN",
+    "aiFit": 66,
+    "score": 68,
+    "rating": "B",
+    "agentReadiness": 0,
+    "scoreBreakdown": {
+      "aiFit": 66,
+      "payoutConfidence": 58,
+      "competition": 89,
+      "clarity": 67,
+      "urgency": 55
+    }
+  },
+  {
+    "id": "github-6855379536",
+    "externalId": "6855379536",
+    "type": "bounty",
+    "status": "active",
+    "source": "GH",
+    "sourceName": "GitHub",
+    "sourceDetail": "Ikalus1988/MisakaNet",
+    "title": "[Bounty] `torrent` — answer 3 linked question(s)",
+    "url": "https://github.com/Ikalus1988/MisakaNet/issues/6441",
+    "reward": 100,
+    "rewardNote": "USD · listed reward",
+    "competition": 1,
+    "hours": [
+      2,
+      8
+    ],
+    "deadlineHours": null,
+    "deadlineLabel": "Open",
+    "tags": [
+      "ready",
+      "bounty"
+    ],
+    "funded": false,
+    "noKyc": true,
+    "security": "safe",
+    "verification": "Maintainer review",
+    "description": "Bounty torrent — answer 3 linked question(s) Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns no match — so there is nothing to link the asker to, and the answer has to be written by someone who saw the failure. - 6399 — Question How should a read-only filesystem duplicate audit account fo",
+    "deliverables": [
+      "Accepted pull request",
+      "Maintainer approval",
+      "Passing repository checks"
+    ],
+    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
+    "createdAt": "2026-12-07T20:22:34Z",
+    "updatedAt": "2026-12-08T03:49:27Z",
+    "freshnessHours": 20,
+    "agentAccess": "UNKNOWN",
+    "aiFit": 58,
+    "score": 67,
+    "rating": "B",
+    "agentReadiness": 0,
+    "scoreBreakdown": {
+      "aiFit": 58,
       "payoutConfidence": 58,
       "competition": 100,
       "clarity": 67,
@@ -444,99 +496,50 @@
     }
   },
   {
-    "id": "github-6821226096",
-    "externalId": "6821226096",
+    "id": "github-6875634138",
+    "externalId": "6875634138",
     "type": "bounty",
     "status": "active",
     "source": "GH",
     "sourceName": "GitHub",
-    "sourceDetail": "siccfo/sic-escrow",
-    "title": "Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
-    "url": "https://github.com/siccfo/sic-escrow/issues/2",
-    "reward": 1000,
+    "sourceDetail": "dev-kp-eloper/BountyScout",
+    "title": "🎯 Bounty Alert: 15 New Opportunityies found",
+    "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1838",
+    "reward": 25,
     "rewardNote": "USD · listed reward",
-    "competition": 9,
+    "competition": 1,
     "hours": [
-      6,
-      18
+      2,
+      8
     ],
     "deadlineHours": null,
     "deadlineLabel": "Open",
     "tags": [
-      "bounty"
+      "bounty-alert"
     ],
-    "funded": true,
+    "funded": false,
     "noKyc": true,
     "security": "safe",
     "verification": "Maintainer review",
-    "description": "Reward: 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Base. Task id 3 in 0x6a156bb17046cb941b79ac7691b242163f98a472 . Deadline: 2026-12-19 07:33 PST (unix 1797694408 ). Spec hash (keccak256 of the exact text below): 0xe6cd07275aa1513bea004d3a971a0652227acfefe6e8bdbd258cdc80699fdb9b Post transaction: https://basescan.org/tx/0xf2904ece68f769d0bb53a7cb348664e84fb78356a",
+    "description": "Active Bounty Scan Results Scan Time: 2026-12-08 16:21 UTC 1. Hackathon Video Production Pack (Pitch+Demo & Technical) (https://github.com/domkoder/rail-bird/issues/19) - Repository: domkoder/rail-bird (https://github.com/domkoder/rail-bird) - Comments: 0 - Last Updated: 2026-12-08T16:21:13Z 2. Security Prover/verifier service leakage checklist + contribution call (https://github.com/coreguard-global/CoreGuard/issues",
     "deliverables": [
       "Accepted pull request",
       "Maintainer approval",
       "Passing repository checks"
     ],
     "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
-    "createdAt": "2026-12-06T02:54:29Z",
-    "updatedAt": "2026-12-07T09:02:49Z",
-    "freshnessHours": 38,
+    "createdAt": "2026-12-08T16:21:29Z",
+    "updatedAt": "2026-12-08T16:33:26Z",
+    "freshnessHours": 1,
     "agentAccess": "UNKNOWN",
-    "aiFit": 66,
-    "score": 69,
+    "aiFit": 58,
+    "score": 67,
     "rating": "B",
     "agentReadiness": 0,
     "scoreBreakdown": {
-      "aiFit": 66,
-      "payoutConfidence": 82,
-      "competition": 67,
-      "clarity": 67,
-      "urgency": 55
-    }
-  },
-  {
-    "id": "github-6821226181",
-    "externalId": "6821226181",
-    "type": "bounty",
-    "status": "active",
-    "source": "GH",
-    "sourceName": "GitHub",
-    "sourceDetail": "siccfo/sic-escrow",
-    "title": "Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
-    "url": "https://github.com/siccfo/sic-escrow/issues/3",
-    "reward": 1000,
-    "rewardNote": "USD · listed reward",
-    "competition": 9,
-    "hours": [
-      6,
-      18
-    ],
-    "deadlineHours": null,
-    "deadlineLabel": "Open",
-    "tags": [
-      "bounty"
-    ],
-    "funded": true,
-    "noKyc": true,
-    "security": "safe",
-    "verification": "Maintainer review",
-    "description": "Reward: 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Base. Task id 4 in 0x6a156bb17046cb941b79ac7691b242163f98a472 . Deadline: 2026-12-19 07:33 PST (unix 1797694408 ). Spec hash (keccak256 of the exact text below): 0x96d16dc3f5e0de0f3b12d13c92e5a1b7f08b078297f161a23640cf8096828bde Post transaction: https://basescan.org/tx/0x661c151552a7de1215175a13ef5613e76a0a19fe8",
-    "deliverables": [
-      "Accepted pull request",
-      "Maintainer approval",
-      "Passing repository checks"
-    ],
-    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
-    "createdAt": "2026-12-06T02:54:30Z",
-    "updatedAt": "2026-12-07T09:02:49Z",
-    "freshnessHours": 38,
-    "agentAccess": "UNKNOWN",
-    "aiFit": 66,
-    "score": 69,
-    "rating": "B",
-    "agentReadiness": 0,
-    "scoreBreakdown": {
-      "aiFit": 66,
-      "payoutConfidence": 82,
-      "competition": 67,
+      "aiFit": 58,
+      "payoutConfidence": 58,
+      "competition": 100,
       "clarity": 67,
       "urgency": 55
     }
@@ -577,8 +580,8 @@
     ],
     "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
     "createdAt": "2026-12-07T07:51:41Z",
-    "updatedAt": "2026-12-07T08:19:19Z",
-    "freshnessHours": 9,
+    "updatedAt": "2026-12-08T02:49:14Z",
+    "freshnessHours": 33,
     "agentAccess": "UNKNOWN",
     "aiFit": 58,
     "score": 66,
@@ -590,106 +593,6 @@
       "competition": 100,
       "clarity": 55,
       "urgency": 55
-    }
-  },
-  {
-    "id": "github-6821225978",
-    "externalId": "6821225978",
-    "type": "bounty",
-    "status": "active",
-    "source": "GH",
-    "sourceName": "GitHub",
-    "sourceDetail": "siccfo/sic-escrow",
-    "title": "Bounty 1 of 3 (task 2): Contract review - 5 USDC",
-    "url": "https://github.com/siccfo/sic-escrow/issues/1",
-    "reward": 1000,
-    "rewardNote": "USD · listed reward",
-    "competition": 9,
-    "hours": [
-      6,
-      18
-    ],
-    "deadlineHours": null,
-    "deadlineLabel": "Open",
-    "tags": [
-      "bounty"
-    ],
-    "funded": true,
-    "noKyc": true,
-    "security": "safe",
-    "verification": "Maintainer review",
-    "description": "Reward: 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Base. Task id 2 in 0x6a156bb17046cb941b79ac7691b242163f98a472 . Deadline: 2026-12-19 07:33 PST (unix 1797694408 ). Spec hash (keccak256 of the exact text below): 0x7e08fd58cf857a7b1fc89d92146bd1f5c4d1fe10ea0d7c8a04ff6a91c47d661a Post transaction: https://basescan.org/tx/0x8ea6660e0d08eda190e46a6ab3902e4b093d874dc",
-    "deliverables": [
-      "Accepted pull request",
-      "Maintainer approval",
-      "Passing repository checks"
-    ],
-    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
-    "createdAt": "2026-12-06T02:54:28Z",
-    "updatedAt": "2026-12-07T16:06:59Z",
-    "freshnessHours": 38,
-    "agentAccess": "UNKNOWN",
-    "aiFit": 58,
-    "score": 66,
-    "rating": "B",
-    "agentReadiness": 0,
-    "scoreBreakdown": {
-      "aiFit": 58,
-      "payoutConfidence": 82,
-      "competition": 67,
-      "clarity": 67,
-      "urgency": 55
-    }
-  },
-  {
-    "id": "superteam-4a19829a-05ba-43ba-a55e-8f77ec989d6e",
-    "externalId": "4a19829a-05ba-43ba-a55e-8f77ec989d6e",
-    "type": "bounty",
-    "status": "active",
-    "source": "ST",
-    "sourceName": "Superteam",
-    "sourceDetail": "Corium",
-    "title": "Write the Best X Thread or Article About Corium",
-    "url": "https://superteam.fun/earn/listing/write-the-best-x-thread-or-article-about-corium",
-    "reward": 350,
-    "rewardNote": "USDC · fixed",
-    "competition": 0,
-    "hours": [
-      3,
-      12
-    ],
-    "deadlineHours": 174,
-    "deadlineLabel": "7d 6h",
-    "tags": [
-      "Content",
-      "USDC"
-    ],
-    "funded": false,
-    "noKyc": false,
-    "security": "safe",
-    "verification": "Platform listing",
-    "description": "Corium is offering 350 USDC for “Write the Best X Thread or Article About Corium”.",
-    "deliverables": [
-      "Follow the original brief",
-      "Submit through Superteam Earn",
-      "Meet the published deadline"
-    ],
-    "risk": "Human participation only. This is a competitive bounty: completing the work does not guarantee a payout.",
-    "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:37.879Z",
-    "agentAccess": "HUMAN_ONLY",
-    "sponsorVerified": false,
-    "featured": false,
-    "aiFit": 50,
-    "score": 66,
-    "rating": "B",
-    "agentReadiness": 0,
-    "scoreBreakdown": {
-      "aiFit": 50,
-      "payoutConfidence": 66,
-      "competition": 100,
-      "clarity": 55,
-      "urgency": 62
     }
   },
   {
@@ -730,7 +633,7 @@
     "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
     "createdAt": "2026-07-13T03:48:37Z",
     "updatedAt": "2026-09-06T17:42:48Z",
-    "freshnessHours": 3541,
+    "freshnessHours": 3565,
     "agentAccess": "UNKNOWN",
     "aiFit": 58,
     "score": 64,
@@ -782,7 +685,309 @@
     "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
     "createdAt": "2026-07-13T03:43:20Z",
     "updatedAt": "2026-08-17T05:04:11Z",
-    "freshnessHours": 3541,
+    "freshnessHours": 3565,
+    "agentAccess": "UNKNOWN",
+    "aiFit": 58,
+    "score": 64,
+    "rating": "C",
+    "agentReadiness": 0,
+    "scoreBreakdown": {
+      "aiFit": 58,
+      "payoutConfidence": 58,
+      "competition": 83,
+      "clarity": 67,
+      "urgency": 55
+    }
+  },
+  {
+    "id": "github-6853980983",
+    "externalId": "6853980983",
+    "type": "bounty",
+    "status": "active",
+    "source": "GH",
+    "sourceName": "GitHub",
+    "sourceDetail": "relayhop/sn-monetization-runtime",
+    "title": "[radar] SN open bounty 2026-12-07T19:03",
+    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1460",
+    "reward": 2026,
+    "rewardNote": "USD · listed reward",
+    "competition": 2,
+    "hours": [
+      16,
+      40
+    ],
+    "deadlineHours": null,
+    "deadlineLabel": "Open",
+    "tags": [
+      "radar",
+      "sn",
+      "bounty"
+    ],
+    "funded": false,
+    "noKyc": true,
+    "security": "safe",
+    "verification": "Maintainer review",
+    "description": "New SN OPEN BOUNTY detected:",
+    "deliverables": [
+      "Accepted pull request",
+      "Maintainer approval",
+      "Passing repository checks"
+    ],
+    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
+    "createdAt": "2026-12-07T19:03:23Z",
+    "updatedAt": "2026-12-08T02:47:58Z",
+    "freshnessHours": 22,
+    "agentAccess": "UNKNOWN",
+    "aiFit": 58,
+    "score": 64,
+    "rating": "C",
+    "agentReadiness": 0,
+    "scoreBreakdown": {
+      "aiFit": 58,
+      "payoutConfidence": 58,
+      "competition": 89,
+      "clarity": 55,
+      "urgency": 55
+    }
+  },
+  {
+    "id": "superteam-5457fede-a7b9-4a35-9f46-f46b7f870fce",
+    "externalId": "5457fede-a7b9-4a35-9f46-f46b7f870fce",
+    "type": "bounty",
+    "status": "active",
+    "source": "ST",
+    "sourceName": "Superteam",
+    "sourceDetail": "Superteam Vietnam",
+    "title": "Build Station: Winter Challenge | Race Updates",
+    "url": "https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates",
+    "reward": 1000,
+    "rewardNote": "USDC · fixed",
+    "competition": 7,
+    "hours": [
+      8,
+      24
+    ],
+    "deadlineHours": 1008,
+    "deadlineLabel": "42 days",
+    "tags": [
+      "Development",
+      "Design",
+      "USDC"
+    ],
+    "funded": true,
+    "noKyc": false,
+    "security": "safe",
+    "verification": "Verified Superteam sponsor",
+    "description": "Superteam Vietnam is offering 1000 USDC for “Build Station: Winter Challenge | Race Updates”.",
+    "deliverables": [
+      "Follow the original brief",
+      "Submit through Superteam Earn",
+      "Meet the published deadline"
+    ],
+    "risk": "Human participation only. This is a competitive bounty: completing the work does not guarantee a payout.",
+    "createdAt": null,
+    "updatedAt": "2026-12-08T16:37:42.546Z",
+    "agentAccess": "HUMAN_ONLY",
+    "sponsorVerified": true,
+    "featured": false,
+    "aiFit": 50,
+    "score": 64,
+    "rating": "C",
+    "agentReadiness": 0,
+    "scoreBreakdown": {
+      "aiFit": 50,
+      "payoutConfidence": 90,
+      "competition": 70,
+      "clarity": 55,
+      "urgency": 42
+    }
+  },
+  {
+    "id": "github-6718533622",
+    "externalId": "6718533622",
+    "type": "bounty",
+    "status": "active",
+    "source": "GH",
+    "sourceName": "GitHub",
+    "sourceDetail": "alwaystrueio/devx-bounties",
+    "title": "[Bounty] Reject a Kupo-only Evolution scaffold unless a compatible provider is configured",
+    "url": "https://github.com/alwaystrueio/devx-bounties/issues/3",
+    "reward": 500,
+    "rewardNote": "USD · listed reward",
+    "competition": 3,
+    "hours": [
+      6,
+      18
+    ],
+    "deadlineHours": null,
+    "deadlineLabel": "Open",
+    "tags": [
+      "Open Source"
+    ],
+    "funded": false,
+    "noKyc": true,
+    "security": "safe",
+    "verification": "Maintainer review",
+    "description": "Terms By accepting this bounty, you accept the Cardano DevX Bounty Program Participant Rules (https://alwaystrue.io/terms-bounties). Upstream issue https://github.com/input-output-hk/cardano-init/issues/66 Problem The scaffolder accepts Evolution with Kupo as the only infrastructure selection, although the generated off-chain starter needs a provider that can evaluate and submit transactions. A developer can select t",
+    "deliverables": [
+      "Accepted pull request",
+      "Maintainer approval",
+      "Passing repository checks"
+    ],
+    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
+    "createdAt": "2026-12-01T10:49:40Z",
+    "updatedAt": "2026-12-08T15:23:26Z",
+    "freshnessHours": 174,
+    "agentAccess": "UNKNOWN",
+    "aiFit": 58,
+    "score": 64,
+    "rating": "C",
+    "agentReadiness": 0,
+    "scoreBreakdown": {
+      "aiFit": 58,
+      "payoutConfidence": 58,
+      "competition": 83,
+      "clarity": 67,
+      "urgency": 55
+    }
+  },
+  {
+    "id": "github-6855388007",
+    "externalId": "6855388007",
+    "type": "bounty",
+    "status": "active",
+    "source": "GH",
+    "sourceName": "GitHub",
+    "sourceDetail": "Ikalus1988/MisakaNet",
+    "title": "[Bounty] `cli pattern there` — answer 2 linked question(s)",
+    "url": "https://github.com/Ikalus1988/MisakaNet/issues/6445",
+    "reward": 100,
+    "rewardNote": "USD · listed reward",
+    "competition": 3,
+    "hours": [
+      2,
+      8
+    ],
+    "deadlineHours": null,
+    "deadlineLabel": "Open",
+    "tags": [
+      "ready",
+      "bounty"
+    ],
+    "funded": false,
+    "noKyc": true,
+    "security": "safe",
+    "verification": "Maintainer review",
+    "description": "Bounty cli pattern there — answer 2 linked question(s) Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns no match — so there is nothing to link the asker to, and the answer has to be written by someone who saw the failure. - 5820 — Question GitHub CLI semantics: gh pr checks exits 1 while o",
+    "deliverables": [
+      "Accepted pull request",
+      "Maintainer approval",
+      "Passing repository checks"
+    ],
+    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
+    "createdAt": "2026-12-07T20:23:02Z",
+    "updatedAt": "2026-12-08T04:00:56Z",
+    "freshnessHours": 20,
+    "agentAccess": "UNKNOWN",
+    "aiFit": 58,
+    "score": 64,
+    "rating": "C",
+    "agentReadiness": 0,
+    "scoreBreakdown": {
+      "aiFit": 58,
+      "payoutConfidence": 58,
+      "competition": 83,
+      "clarity": 67,
+      "urgency": 55
+    }
+  },
+  {
+    "id": "github-6855387685",
+    "externalId": "6855387685",
+    "type": "bounty",
+    "status": "active",
+    "source": "GH",
+    "sourceName": "GitHub",
+    "sourceDetail": "Ikalus1988/MisakaNet",
+    "title": "[Bounty] `failure report validation` — answer 2 linked question(s)",
+    "url": "https://github.com/Ikalus1988/MisakaNet/issues/6444",
+    "reward": 100,
+    "rewardNote": "USD · listed reward",
+    "competition": 3,
+    "hours": [
+      2,
+      8
+    ],
+    "deadlineHours": null,
+    "deadlineLabel": "Open",
+    "tags": [
+      "ready",
+      "bounty"
+    ],
+    "funded": false,
+    "noKyc": true,
+    "security": "safe",
+    "verification": "Maintainer review",
+    "description": "Bounty failure report validation — answer 2 linked question(s) Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns no match — so there is nothing to link the asker to, and the answer has to be written by someone who saw the failure. - 5725 — Question What is the supported offline restore vali",
+    "deliverables": [
+      "Accepted pull request",
+      "Maintainer approval",
+      "Passing repository checks"
+    ],
+    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
+    "createdAt": "2026-12-07T20:23:01Z",
+    "updatedAt": "2026-12-08T03:59:38Z",
+    "freshnessHours": 20,
+    "agentAccess": "UNKNOWN",
+    "aiFit": 58,
+    "score": 64,
+    "rating": "C",
+    "agentReadiness": 0,
+    "scoreBreakdown": {
+      "aiFit": 58,
+      "payoutConfidence": 58,
+      "competition": 83,
+      "clarity": 67,
+      "urgency": 55
+    }
+  },
+  {
+    "id": "github-6855381296",
+    "externalId": "6855381296",
+    "type": "bounty",
+    "status": "active",
+    "source": "GH",
+    "sourceName": "GitHub",
+    "sourceDetail": "Ikalus1988/MisakaNet",
+    "title": "[Bounty] `service` — answer 3 linked question(s)",
+    "url": "https://github.com/Ikalus1988/MisakaNet/issues/6442",
+    "reward": 100,
+    "rewardNote": "USD · listed reward",
+    "competition": 3,
+    "hours": [
+      2,
+      8
+    ],
+    "deadlineHours": null,
+    "deadlineLabel": "Open",
+    "tags": [
+      "ready",
+      "bounty"
+    ],
+    "funded": false,
+    "noKyc": true,
+    "security": "safe",
+    "verification": "Maintainer review",
+    "description": "Bounty service — answer 3 linked question(s) Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns no match — so there is nothing to link the asker to, and the answer has to be written by someone who saw the failure. - 6273 — Question On an LXC bind mount, a single-file read run as the media se",
+    "deliverables": [
+      "Accepted pull request",
+      "Maintainer approval",
+      "Passing repository checks"
+    ],
+    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
+    "createdAt": "2026-12-07T20:22:40Z",
+    "updatedAt": "2026-12-08T03:50:45Z",
+    "freshnessHours": 20,
     "agentAccess": "UNKNOWN",
     "aiFit": 58,
     "score": 64,
@@ -808,13 +1013,13 @@
     "url": "https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards",
     "reward": 500,
     "rewardNote": "USDC · fixed",
-    "competition": 36,
+    "competition": 37,
     "hours": [
       3,
       12
     ],
-    "deadlineHours": 414,
-    "deadlineLabel": "17d 6h",
+    "deadlineHours": 390,
+    "deadlineLabel": "16d 6h",
     "tags": [
       "Development",
       "Design",
@@ -833,7 +1038,7 @@
     ],
     "risk": "Human participation only. This is a competitive bounty: completing the work does not guarantee a payout.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:37.879Z",
+    "updatedAt": "2026-12-08T16:37:42.546Z",
     "agentAccess": "HUMAN_ONLY",
     "sponsorVerified": false,
     "featured": false,
@@ -844,75 +1049,73 @@
     "scoreBreakdown": {
       "aiFit": 74,
       "payoutConfidence": 66,
-      "competition": 46,
+      "competition": 45,
       "clarity": 55,
       "urgency": 62
     }
   },
   {
-    "id": "github-4559170658",
-    "externalId": "4559170658",
+    "id": "github-6765399375",
+    "externalId": "6765399375",
     "type": "bounty",
     "status": "active",
     "source": "GH",
     "sourceName": "GitHub",
-    "sourceDetail": "commaai/opendbc",
-    "title": "[$10k bounty] Ford F-150 2026 (TRON) support",
-    "url": "https://github.com/commaai/opendbc/issues/3426",
-    "reward": 10000,
+    "sourceDetail": "alwaystrueio/devx-bounties",
+    "title": "[Bounty] Make the installer-recipe gate retry transient failures instead of reporting healthy recipes broken",
+    "url": "https://github.com/alwaystrueio/devx-bounties/issues/5",
+    "reward": 500,
     "rewardNote": "USD · listed reward",
-    "competition": 12,
+    "competition": 5,
     "hours": [
-      16,
-      40
+      6,
+      18
     ],
     "deadlineHours": null,
     "deadlineLabel": "Open",
     "tags": [
-      "ford",
-      "car port",
-      "bounty"
+      "Open Source"
     ],
     "funded": false,
     "noKyc": true,
     "security": "safe",
     "verification": "Maintainer review",
-    "description": "Let's get the new F-150s supported! Any TRON platform (https://bluepilot.dev/2025/08/13/confirmed-tron-status-list/) car model is also eligible for this bounty. Requires a harness design (schematic), a high quality lateral port, and at least a proof-of-concept for longitudinal support. The full $10k is for a normal openpilot experience: user is ready to go after installing compatible hardware and openpilot. $2k for s",
+    "description": "Terms By accepting this bounty, you accept the Cardano DevX Bounty Program Participant Rules (https://alwaystrue.io/terms-bounties). Upstream issue https://github.com/input-output-hk/cardano-init/issues/145 Maintainer confirmation Pending — requested at https://github.com/input-output-hk/cardano-init/issues/145 issuecomment-7373999301 (root-cause analysis + proposed acceptance criteria posted; awaiting a maintainer's",
     "deliverables": [
       "Accepted pull request",
       "Maintainer approval",
       "Passing repository checks"
     ],
     "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
-    "createdAt": "2026-05-31T22:10:24Z",
-    "updatedAt": "2026-12-07T05:21:49Z",
-    "freshnessHours": 4555,
+    "createdAt": "2026-12-03T09:39:10Z",
+    "updatedAt": "2026-12-08T16:30:39Z",
+    "freshnessHours": 127,
     "agentAccess": "UNKNOWN",
-    "aiFit": 66,
-    "score": 62,
+    "aiFit": 58,
+    "score": 63,
     "rating": "C",
     "agentReadiness": 0,
     "scoreBreakdown": {
-      "aiFit": 66,
+      "aiFit": 58,
       "payoutConfidence": 58,
-      "competition": 62,
-      "clarity": 67,
+      "competition": 76,
+      "clarity": 77,
       "urgency": 55
     }
   },
   {
-    "id": "github-6834402872",
-    "externalId": "6834402872",
+    "id": "github-6865424384",
+    "externalId": "6865424384",
     "type": "bounty",
     "status": "active",
     "source": "GH",
     "sourceName": "GitHub",
     "sourceDetail": "relayhop/sn-monetization-runtime",
-    "title": "[radar] SN open bounty 2026-12-06T23:15",
-    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1458",
+    "title": "[radar] SN open bounty 2026-12-08T07:35",
+    "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1462",
     "reward": 2026,
     "rewardNote": "USD · listed reward",
-    "competition": 3,
+    "competition": 4,
     "hours": [
       16,
       40
@@ -935,9 +1138,9 @@
       "Passing repository checks"
     ],
     "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
-    "createdAt": "2026-12-06T23:15:08Z",
-    "updatedAt": "2026-12-07T02:30:28Z",
-    "freshnessHours": 18,
+    "createdAt": "2026-12-08T07:35:14Z",
+    "updatedAt": "2026-12-08T09:11:13Z",
+    "freshnessHours": 9,
     "agentAccess": "UNKNOWN",
     "aiFit": 58,
     "score": 62,
@@ -946,7 +1149,7 @@
     "scoreBreakdown": {
       "aiFit": 58,
       "payoutConfidence": 58,
-      "competition": 83,
+      "competition": 79,
       "clarity": 55,
       "urgency": 55
     }
@@ -963,7 +1166,7 @@
     "url": "https://github.com/QubesOS/qubes-issues/issues/10567",
     "reward": 2600,
     "rewardNote": "USD · listed reward",
-    "competition": 21,
+    "competition": 22,
     "hours": [
       16,
       40
@@ -988,60 +1191,8 @@
     ],
     "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
     "createdAt": "2026-01-12T04:43:57Z",
-    "updatedAt": "2026-12-07T13:10:42Z",
-    "freshnessHours": 7908,
-    "agentAccess": "UNKNOWN",
-    "aiFit": 66,
-    "score": 61,
-    "rating": "C",
-    "agentReadiness": 0,
-    "scoreBreakdown": {
-      "aiFit": 66,
-      "payoutConfidence": 58,
-      "competition": 54,
-      "clarity": 67,
-      "urgency": 55
-    }
-  },
-  {
-    "id": "github-3568021671",
-    "externalId": "3568021671",
-    "type": "bounty",
-    "status": "active",
-    "source": "GH",
-    "sourceName": "GitHub",
-    "sourceDetail": "daydreamsai/agent-bounties",
-    "title": "Approval Risk Auditor",
-    "url": "https://github.com/daydreamsai/agent-bounties/issues/5",
-    "reward": 1000,
-    "rewardNote": "USD · listed reward",
-    "competition": 41,
-    "hours": [
-      6,
-      18
-    ],
-    "deadlineHours": null,
-    "deadlineLabel": "Open",
-    "tags": [
-      "bounty",
-      "security",
-      "wallet-tools",
-      "$1000"
-    ],
-    "funded": false,
-    "noKyc": true,
-    "security": "safe",
-    "verification": "Maintainer review",
-    "description": "Purpose Flag unlimited or stale ERC-20 / NFT approvals and build revoke calls. Specification Job: Detect risky approvals and output safe revocation data. Inputs: - wallet - Wallet address to audit - chains - Chains to scan Returns: - approvals - List of all approvals found - risk flags - Risk indicators for each approval - revoke tx data - Transaction data to revoke approvals Acceptance Criteria ✅ Matches Etherscan a",
-    "deliverables": [
-      "Accepted pull request",
-      "Maintainer approval",
-      "Passing repository checks"
-    ],
-    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
-    "createdAt": "2025-10-29T21:45:31Z",
-    "updatedAt": "2026-12-07T09:43:41Z",
-    "freshnessHours": 9691,
+    "updatedAt": "2026-12-08T15:54:36Z",
+    "freshnessHours": 7932,
     "agentAccess": "UNKNOWN",
     "aiFit": 66,
     "score": 60,
@@ -1050,113 +1201,58 @@
     "scoreBreakdown": {
       "aiFit": 66,
       "payoutConfidence": 58,
-      "competition": 44,
-      "clarity": 77,
+      "competition": 53,
+      "clarity": 67,
       "urgency": 55
     }
   },
   {
-    "id": "devpost-31973",
-    "externalId": "31973",
-    "type": "hackathon",
+    "id": "github-6582907831",
+    "externalId": "6582907831",
+    "type": "bounty",
     "status": "active",
-    "source": "DEV",
-    "sourceName": "Devpost",
-    "sourceDetail": "Google",
-    "title": "Deck the Pixels",
-    "url": "https://deckthepixels.devpost.com/",
-    "reward": 25000,
-    "rewardNote": "USD · prize pool",
-    "competition": 3834,
+    "source": "GH",
+    "sourceName": "GitHub",
+    "sourceDetail": "madin-ll/bounty-pipeline-e2e-verify",
+    "title": "💎 Bounty $50: parse_duration drops the days (d) unit",
+    "url": "https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1",
+    "reward": 50,
+    "rewardNote": "USD · listed reward",
+    "competition": 23,
     "hours": [
-      24,
-      80
+      2,
+      8
     ],
-    "deadlineHours": 4,
-    "deadlineLabel": "about 4 hours left",
+    "deadlineHours": null,
+    "deadlineLabel": "Open",
     "tags": [
-      "Design",
-      "Machine Learning/AI",
-      "Low/No Code"
+      "💎 Bounty"
     ],
-    "funded": true,
-    "noKyc": false,
+    "funded": false,
+    "noKyc": true,
     "security": "safe",
-    "verification": "Organizer rules + jury",
-    "description": "Google is running Deck the Pixels. Nov 10 - Dec 07, 2026 Online",
+    "verification": "Maintainer review",
+    "description": "Steps to reproduce 1. Run pytest -q 2. Call parse duration(\"1d\") - returns 0 instead of 86400 3. Call parse duration(\"2d4h\") - returns 14400 instead of 187200 Affected file: duration utils.py",
     "deliverables": [
-      "Working project",
-      "Public submission",
-      "Demo and project description"
+      "Accepted pull request",
+      "Maintainer approval",
+      "Passing repository checks"
     ],
-    "risk": "High registration count. Prize distribution, eligibility and judging rules should be reviewed before committing.",
-    "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:36.908Z",
-    "registrations": 3834,
-    "location": "Online",
-    "agentAccess": "HUMAN_ONLY",
+    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
+    "createdAt": "2026-11-24T13:30:46Z",
+    "updatedAt": "2026-12-08T16:00:04Z",
+    "freshnessHours": 339,
+    "agentAccess": "UNKNOWN",
     "aiFit": 58,
     "score": 59,
     "rating": "C",
     "agentReadiness": 0,
     "scoreBreakdown": {
       "aiFit": 58,
-      "payoutConfidence": 90,
-      "competition": 0,
-      "clarity": 65,
-      "urgency": 92
-    }
-  },
-  {
-    "id": "devpost-32079",
-    "externalId": "32079",
-    "type": "hackathon",
-    "status": "active",
-    "source": "DEV",
-    "sourceName": "Devpost",
-    "sourceDetail": "Devpost",
-    "title": "Learn AR with SPECS",
-    "url": "https://learn-specs.devpost.com/",
-    "reward": 2500,
-    "rewardNote": "USD · prize pool",
-    "competition": 919,
-    "hours": [
-      24,
-      80
-    ],
-    "deadlineHours": 5,
-    "deadlineLabel": "about 5 hours left",
-    "tags": [
-      "AR/VR",
-      "Design",
-      "Machine Learning/AI"
-    ],
-    "funded": true,
-    "noKyc": false,
-    "security": "safe",
-    "verification": "Organizer rules + jury",
-    "description": "Devpost is running Learn AR with SPECS. Nov 10 - Dec 07, 2026 Online",
-    "deliverables": [
-      "Working project",
-      "Public submission",
-      "Demo and project description"
-    ],
-    "risk": "Review eligibility, judging criteria and prize distribution on the original listing.",
-    "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:37.012Z",
-    "registrations": 919,
-    "location": "Online",
-    "agentAccess": "HUMAN_ONLY",
-    "aiFit": 58,
-    "score": 59,
-    "rating": "C",
-    "agentReadiness": 0,
-    "scoreBreakdown": {
-      "aiFit": 58,
-      "payoutConfidence": 90,
-      "competition": 0,
-      "clarity": 65,
-      "urgency": 92
+      "payoutConfidence": 58,
+      "competition": 52,
+      "clarity": 87,
+      "urgency": 55
     }
   },
   {
@@ -1171,7 +1267,7 @@
     "url": "https://cloud9.devpost.com/",
     "reward": 25000,
     "rewardNote": "USD · prize pool",
-    "competition": 2462,
+    "competition": 2589,
     "hours": [
       24,
       80
@@ -1195,8 +1291,8 @@
     ],
     "risk": "High registration count. Prize distribution, eligibility and judging rules should be reviewed before committing.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:36.908Z",
-    "registrations": 2462,
+    "updatedAt": "2026-12-08T16:37:41.666Z",
+    "registrations": 2589,
     "location": "Online",
     "agentAccess": "HUMAN_ONLY",
     "aiFit": 66,
@@ -1223,7 +1319,7 @@
     "url": "https://cognizant-agenticweb.devpost.com/",
     "reward": 10000,
     "rewardNote": "USD · prize pool",
-    "competition": 4170,
+    "competition": 4604,
     "hours": [
       24,
       80
@@ -1247,8 +1343,8 @@
     ],
     "risk": "High registration count. Prize distribution, eligibility and judging rules should be reviewed before committing.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:36.908Z",
-    "registrations": 4170,
+    "updatedAt": "2026-12-08T16:37:41.666Z",
+    "registrations": 4604,
     "location": "Online",
     "agentAccess": "HUMAN_ONLY",
     "aiFit": 66,
@@ -1275,13 +1371,13 @@
     "url": "https://ai-agents-founders-hetic-26.devpost.com/",
     "reward": 1000,
     "rewardNote": "USD · prize pool",
-    "competition": 762,
+    "competition": 779,
     "hours": [
       24,
       80
     ],
-    "deadlineHours": 264,
-    "deadlineLabel": "11 days left",
+    "deadlineHours": 240,
+    "deadlineLabel": "10 days left",
     "tags": [
       "Low/No Code",
       "Machine Learning/AI",
@@ -1299,8 +1395,8 @@
     ],
     "risk": "Review eligibility, judging criteria and prize distribution on the original listing.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:37.012Z",
-    "registrations": 762,
+    "updatedAt": "2026-12-08T16:37:41.787Z",
+    "registrations": 779,
     "location": "Online",
     "agentAccess": "HUMAN_ONLY",
     "aiFit": 66,
@@ -1316,58 +1412,6 @@
     }
   },
   {
-    "id": "github-4543804299",
-    "externalId": "4543804299",
-    "type": "bounty",
-    "status": "active",
-    "source": "GH",
-    "sourceName": "GitHub",
-    "sourceDetail": "warpspeedopen-source/warpspeed-bounties",
-    "title": "[PAID BOUNTY - $750] Audio Note Recording",
-    "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/9",
-    "reward": 750,
-    "rewardNote": "USD · listed reward",
-    "competition": 50,
-    "hours": [
-      6,
-      18
-    ],
-    "deadlineHours": null,
-    "deadlineLabel": "Open",
-    "tags": [
-      "help wanted",
-      "bounty",
-      "paid",
-      "open"
-    ],
-    "funded": false,
-    "noKyc": true,
-    "security": "safe",
-    "verification": "Maintainer review",
-    "description": "Bounty Overview Build full audio-note recording, playback, transcription, and management support for the warpSpeed Notes experience. This bounty allows users to record quick voice notes directly inside the app, save them as audio attachments to notes, transcribe them into text, and replay/manage them later through a reliable in-note audio player. The implementation should use the provided app skeleton and OpenAPI spe",
-    "deliverables": [
-      "Accepted pull request",
-      "Maintainer approval",
-      "Passing repository checks"
-    ],
-    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
-    "createdAt": "2026-05-28T21:03:15Z",
-    "updatedAt": "2026-12-07T16:25:05Z",
-    "freshnessHours": 4628,
-    "agentAccess": "UNKNOWN",
-    "aiFit": 66,
-    "score": 58,
-    "rating": "C",
-    "agentReadiness": 0,
-    "scoreBreakdown": {
-      "aiFit": 66,
-      "payoutConfidence": 58,
-      "competition": 41,
-      "clarity": 67,
-      "urgency": 55
-    }
-  },
-  {
     "id": "devpost-31994",
     "externalId": "31994",
     "type": "hackathon",
@@ -1379,7 +1423,7 @@
     "url": "https://ai-openbuild.devpost.com/",
     "reward": 150,
     "rewardNote": "USD · prize pool",
-    "competition": 534,
+    "competition": 583,
     "hours": [
       24,
       80
@@ -1403,8 +1447,8 @@
     ],
     "risk": "Review eligibility, judging criteria and prize distribution on the original listing.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:37.120Z",
-    "registrations": 534,
+    "updatedAt": "2026-12-08T16:37:41.887Z",
+    "registrations": 583,
     "location": "Online",
     "agentAccess": "HUMAN_ONLY",
     "aiFit": 58,
@@ -1414,7 +1458,7 @@
     "scoreBreakdown": {
       "aiFit": 58,
       "payoutConfidence": 90,
-      "competition": 5,
+      "competition": 3,
       "clarity": 65,
       "urgency": 78
     }
@@ -1431,13 +1475,13 @@
     "url": "https://aws-agentic-msp.devpost.com/",
     "reward": 64000,
     "rewardNote": "USD · prize pool",
-    "competition": 749,
+    "competition": 762,
     "hours": [
       24,
       80
     ],
-    "deadlineHours": 96,
-    "deadlineLabel": "4 days left",
+    "deadlineHours": 72,
+    "deadlineLabel": "3 days left",
     "tags": [
       "Machine Learning/AI",
       "Productivity",
@@ -1455,8 +1499,60 @@
     ],
     "risk": "Review eligibility, judging criteria and prize distribution on the original listing.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:37.012Z",
-    "registrations": 749,
+    "updatedAt": "2026-12-08T16:37:41.787Z",
+    "registrations": 762,
+    "location": "Online",
+    "agentAccess": "HUMAN_ONLY",
+    "aiFit": 58,
+    "score": 57,
+    "rating": "C",
+    "agentReadiness": 0,
+    "scoreBreakdown": {
+      "aiFit": 58,
+      "payoutConfidence": 90,
+      "competition": 0,
+      "clarity": 65,
+      "urgency": 78
+    }
+  },
+  {
+    "id": "devpost-31083",
+    "externalId": "31083",
+    "type": "hackathon",
+    "status": "active",
+    "source": "DEV",
+    "sourceName": "Devpost",
+    "sourceDetail": "QNX",
+    "title": "QNX Global Hackathon",
+    "url": "https://qnx.devpost.com/",
+    "reward": 50000,
+    "rewardNote": "USD · prize pool",
+    "competition": 4167,
+    "hours": [
+      24,
+      80
+    ],
+    "deadlineHours": 168,
+    "deadlineLabel": "7 days left",
+    "tags": [
+      "IoT",
+      "Machine Learning/AI",
+      "Open Ended"
+    ],
+    "funded": true,
+    "noKyc": false,
+    "security": "safe",
+    "verification": "Organizer rules + jury",
+    "description": "QNX is running QNX Global Hackathon. Nov 02 - Dec 15, 2026 Online",
+    "deliverables": [
+      "Working project",
+      "Public submission",
+      "Demo and project description"
+    ],
+    "risk": "High registration count. Prize distribution, eligibility and judging rules should be reviewed before committing.",
+    "createdAt": null,
+    "updatedAt": "2026-12-08T16:37:41.666Z",
+    "registrations": 4167,
     "location": "Online",
     "agentAccess": "HUMAN_ONLY",
     "aiFit": 58,
@@ -1483,13 +1579,13 @@
     "url": "https://codegeist2026.devpost.com/",
     "reward": 120000,
     "rewardNote": "USD · prize pool",
-    "competition": 8372,
+    "competition": 8681,
     "hours": [
       24,
       80
     ],
-    "deadlineHours": 360,
-    "deadlineLabel": "15 days left",
+    "deadlineHours": 336,
+    "deadlineLabel": "14 days left",
     "tags": [
       "Machine Learning/AI",
       "Enterprise",
@@ -1507,8 +1603,8 @@
     ],
     "risk": "High registration count. Prize distribution, eligibility and judging rules should be reviewed before committing.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:36.908Z",
-    "registrations": 8372,
+    "updatedAt": "2026-12-08T16:37:41.666Z",
+    "registrations": 8681,
     "location": "Online",
     "agentAccess": "HUMAN_ONLY",
     "aiFit": 58,
@@ -1524,18 +1620,18 @@
     }
   },
   {
-    "id": "devpost-31083",
-    "externalId": "31083",
+    "id": "devpost-31552",
+    "externalId": "31552",
     "type": "hackathon",
     "status": "active",
     "source": "DEV",
     "sourceName": "Devpost",
-    "sourceDetail": "QNX",
-    "title": "QNX Global Hackathon",
-    "url": "https://qnx.devpost.com/",
-    "reward": 50000,
+    "sourceDetail": "UGREEN",
+    "title": "UGREEN Hackathon 2026 on AI NAS",
+    "url": "https://ugreenhackathon.devpost.com/",
+    "reward": 46000,
     "rewardNote": "USD · prize pool",
-    "competition": 4063,
+    "competition": 2795,
     "hours": [
       24,
       80
@@ -1543,15 +1639,15 @@
     "deadlineHours": 192,
     "deadlineLabel": "8 days left",
     "tags": [
-      "IoT",
+      "Lifehacks",
       "Machine Learning/AI",
-      "Open Ended"
+      "Productivity"
     ],
     "funded": true,
     "noKyc": false,
     "security": "safe",
     "verification": "Organizer rules + jury",
-    "description": "QNX is running QNX Global Hackathon. Nov 02 - Dec 15, 2026 Online",
+    "description": "UGREEN is running UGREEN Hackathon 2026 on AI NAS. Oct 22 - Dec 16, 2026 Online",
     "deliverables": [
       "Working project",
       "Public submission",
@@ -1559,8 +1655,8 @@
     ],
     "risk": "High registration count. Prize distribution, eligibility and judging rules should be reviewed before committing.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:36.908Z",
-    "registrations": 4063,
+    "updatedAt": "2026-12-08T16:37:41.666Z",
+    "registrations": 2795,
     "location": "Online",
     "agentAccess": "HUMAN_ONLY",
     "aiFit": 58,
@@ -1587,13 +1683,13 @@
     "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
     "reward": 15000,
     "rewardNote": "USD · prize pool",
-    "competition": 597,
+    "competition": 644,
     "hours": [
       24,
       80
     ],
-    "deadlineHours": 576,
-    "deadlineLabel": "24 days left",
+    "deadlineHours": 552,
+    "deadlineLabel": "23 days left",
     "tags": [
       "Machine Learning/AI",
       "Open Ended",
@@ -1611,8 +1707,8 @@
     ],
     "risk": "Review eligibility, judging criteria and prize distribution on the original listing.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:37.120Z",
-    "registrations": 597,
+    "updatedAt": "2026-12-08T16:37:41.787Z",
+    "registrations": 644,
     "location": "Online",
     "agentAccess": "HUMAN_ONLY",
     "aiFit": 58,
@@ -1622,7 +1718,7 @@
     "scoreBreakdown": {
       "aiFit": 58,
       "payoutConfidence": 90,
-      "competition": 3,
+      "competition": 2,
       "clarity": 65,
       "urgency": 62
     }
@@ -1639,13 +1735,13 @@
     "url": "https://arbiter-hacks-v1.devpost.com/",
     "reward": 7800,
     "rewardNote": "USD · prize pool",
-    "competition": 1966,
+    "competition": 2020,
     "hours": [
       24,
       80
     ],
-    "deadlineHours": 336,
-    "deadlineLabel": "14 days left",
+    "deadlineHours": 312,
+    "deadlineLabel": "13 days left",
     "tags": [
       "Beginner Friendly",
       "Machine Learning/AI",
@@ -1663,8 +1759,8 @@
     ],
     "risk": "High registration count. Prize distribution, eligibility and judging rules should be reviewed before committing.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:36.908Z",
-    "registrations": 1966,
+    "updatedAt": "2026-12-08T16:37:41.666Z",
+    "registrations": 2020,
     "location": "Online",
     "agentAccess": "HUMAN_ONLY",
     "aiFit": 58,
@@ -1691,13 +1787,13 @@
     "url": "https://slayy-hacks.devpost.com/",
     "reward": 4500,
     "rewardNote": "USD · prize pool",
-    "competition": 1250,
+    "competition": 1275,
     "hours": [
       24,
       80
     ],
-    "deadlineHours": 432,
-    "deadlineLabel": "18 days left",
+    "deadlineHours": 408,
+    "deadlineLabel": "17 days left",
     "tags": [
       "Beginner Friendly",
       "Open Ended",
@@ -1715,8 +1811,8 @@
     ],
     "risk": "High registration count. Prize distribution, eligibility and judging rules should be reviewed before committing.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:37.012Z",
-    "registrations": 1250,
+    "updatedAt": "2026-12-08T16:37:41.787Z",
+    "registrations": 1275,
     "location": "Online",
     "agentAccess": "HUMAN_ONLY",
     "aiFit": 58,
@@ -1743,13 +1839,13 @@
     "url": "https://genhacks-open.devpost.com/",
     "reward": 1050,
     "rewardNote": "USD · prize pool",
-    "competition": 1208,
+    "competition": 1247,
     "hours": [
       24,
       80
     ],
-    "deadlineHours": 456,
-    "deadlineLabel": "19 days left",
+    "deadlineHours": 432,
+    "deadlineLabel": "18 days left",
     "tags": [
       "Beginner Friendly",
       "IoT",
@@ -1767,8 +1863,8 @@
     ],
     "risk": "High registration count. Prize distribution, eligibility and judging rules should be reviewed before committing.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:37.012Z",
-    "registrations": 1208,
+    "updatedAt": "2026-12-08T16:37:41.787Z",
+    "registrations": 1247,
     "location": "Online",
     "agentAccess": "HUMAN_ONLY",
     "aiFit": 58,
@@ -1784,110 +1880,6 @@
     }
   },
   {
-    "id": "github-4543756397",
-    "externalId": "4543756397",
-    "type": "bounty",
-    "status": "active",
-    "source": "GH",
-    "sourceName": "GitHub",
-    "sourceDetail": "warpspeedopen-source/warpspeed-bounties",
-    "title": "[PAID BOUNTY - $660] Enhanced Image Preview",
-    "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/6",
-    "reward": 660,
-    "rewardNote": "USD · listed reward",
-    "competition": 37,
-    "hours": [
-      6,
-      18
-    ],
-    "deadlineHours": null,
-    "deadlineLabel": "Open",
-    "tags": [
-      "help wanted",
-      "bounty",
-      "paid",
-      "open"
-    ],
-    "funded": false,
-    "noKyc": true,
-    "security": "safe",
-    "verification": "Maintainer review",
-    "description": "Bounty Overview Build an enhanced full-screen image preview experience for the warpSpeed app. This bounty upgrades how users view images across the app. When a user taps an image, it should open in a fast, smooth, full-screen modal/lightbox with zoom, pan, swipe navigation, and optional actions such as download, share, and delete where permissions allow. The goal is to make image viewing feel modern, responsive, and ",
-    "deliverables": [
-      "Accepted pull request",
-      "Maintainer approval",
-      "Passing repository checks"
-    ],
-    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
-    "createdAt": "2026-05-28T20:55:43Z",
-    "updatedAt": "2026-12-07T16:24:47Z",
-    "freshnessHours": 4628,
-    "agentAccess": "UNKNOWN",
-    "aiFit": 58,
-    "score": 56,
-    "rating": "C",
-    "agentReadiness": 0,
-    "scoreBreakdown": {
-      "aiFit": 58,
-      "payoutConfidence": 58,
-      "competition": 45,
-      "clarity": 67,
-      "urgency": 55
-    }
-  },
-  {
-    "id": "github-4543236885",
-    "externalId": "4543236885",
-    "type": "bounty",
-    "status": "active",
-    "source": "GH",
-    "sourceName": "GitHub",
-    "sourceDetail": "warpspeedopen-source/warpspeed-bounties",
-    "title": "[PAID BOUNTY - $440] Messenger Group Chat Poll Creation & Voting UI",
-    "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/3",
-    "reward": 440,
-    "rewardNote": "USD · listed reward",
-    "competition": 42,
-    "hours": [
-      2,
-      8
-    ],
-    "deadlineHours": null,
-    "deadlineLabel": "Open",
-    "tags": [
-      "help wanted",
-      "bounty",
-      "paid",
-      "open"
-    ],
-    "funded": false,
-    "noKyc": true,
-    "security": "safe",
-    "verification": "Maintainer review",
-    "description": "Bounty Overview Build a poll creation and voting feature for group chats in the warpSpeed app. The feature should allow users to create polls directly from the group chat input area, send polls inline into the conversation, vote on options, view real-time results, and open a detailed “View Votes” bottom sheet. The experience should feel smooth, intuitive, and consistent with modern messaging apps such as WhatsApp. Th",
-    "deliverables": [
-      "Accepted pull request",
-      "Maintainer approval",
-      "Passing repository checks"
-    ],
-    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
-    "createdAt": "2026-05-28T19:35:25Z",
-    "updatedAt": "2026-12-07T16:24:20Z",
-    "freshnessHours": 4629,
-    "agentAccess": "UNKNOWN",
-    "aiFit": 58,
-    "score": 56,
-    "rating": "C",
-    "agentReadiness": 0,
-    "scoreBreakdown": {
-      "aiFit": 58,
-      "payoutConfidence": 58,
-      "competition": 43,
-      "clarity": 67,
-      "urgency": 55
-    }
-  },
-  {
     "id": "devpost-31886",
     "externalId": "31886",
     "type": "hackathon",
@@ -1899,7 +1891,7 @@
     "url": "https://pico-space-program.devpost.com/",
     "reward": 51000,
     "rewardNote": "USD · prize pool",
-    "competition": 793,
+    "competition": 825,
     "hours": [
       24,
       80
@@ -1923,8 +1915,8 @@
     ],
     "risk": "Review eligibility, judging criteria and prize distribution on the original listing.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:37.012Z",
-    "registrations": 793,
+    "updatedAt": "2026-12-08T16:37:41.787Z",
+    "registrations": 825,
     "location": "Online",
     "agentAccess": "HUMAN_ONLY",
     "aiFit": 58,
@@ -1951,7 +1943,7 @@
     "url": "https://twilio.devpost.com/",
     "reward": 30000,
     "rewardNote": "USD · prize pool",
-    "competition": 2071,
+    "competition": 2401,
     "hours": [
       24,
       80
@@ -1975,8 +1967,8 @@
     ],
     "risk": "High registration count. Prize distribution, eligibility and judging rules should be reviewed before committing.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:36.908Z",
-    "registrations": 2071,
+    "updatedAt": "2026-12-08T16:37:41.666Z",
+    "registrations": 2401,
     "location": "Online",
     "agentAccess": "HUMAN_ONLY",
     "aiFit": 58,
@@ -2083,7 +2075,7 @@
     "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
     "createdAt": "2026-05-22T20:12:15Z",
     "updatedAt": "2026-12-06T04:44:02Z",
-    "freshnessHours": 4773,
+    "freshnessHours": 4796,
     "agentAccess": "UNKNOWN",
     "aiFit": 58,
     "score": 54,
@@ -2098,53 +2090,53 @@
     }
   },
   {
-    "id": "devpost-31797",
-    "externalId": "31797",
-    "type": "hackathon",
+    "id": "superteam-4a19829a-05ba-43ba-a55e-8f77ec989d6e",
+    "externalId": "4a19829a-05ba-43ba-a55e-8f77ec989d6e",
+    "type": "bounty",
     "status": "active",
-    "source": "DEV",
-    "sourceName": "Devpost",
-    "sourceDetail": "HackathonForEveryone",
-    "title": "Green Shift Hacks",
-    "url": "https://green-shift-hacks.devpost.com/",
-    "reward": 125,
-    "rewardNote": "USD · prize pool",
-    "competition": 375,
+    "source": "ST",
+    "sourceName": "Superteam",
+    "sourceDetail": "Corium",
+    "title": "Write the Best X Thread or Article About Corium",
+    "url": "https://superteam.fun/earn/listing/write-the-best-x-thread-or-article-about-corium",
+    "reward": 350,
+    "rewardNote": "USDC · fixed",
+    "competition": 71,
     "hours": [
-      24,
-      80
+      3,
+      12
     ],
-    "deadlineHours": 72,
-    "deadlineLabel": "3 days left",
+    "deadlineHours": 150,
+    "deadlineLabel": "6d 6h",
     "tags": [
-      "Beginner Friendly",
-      "Social Good"
+      "Content",
+      "USDC"
     ],
-    "funded": true,
+    "funded": false,
     "noKyc": false,
     "security": "safe",
-    "verification": "Organizer rules + jury",
-    "description": "HackathonForEveryone is running Green Shift Hacks. Oct 18 - Dec 10, 2026 Online",
+    "verification": "Platform listing",
+    "description": "Corium is offering 350 USDC for “Write the Best X Thread or Article About Corium”.",
     "deliverables": [
-      "Working project",
-      "Public submission",
-      "Demo and project description"
+      "Follow the original brief",
+      "Submit through Superteam Earn",
+      "Meet the published deadline"
     ],
-    "risk": "Review eligibility, judging criteria and prize distribution on the original listing.",
+    "risk": "Human participation only. This is a competitive bounty: completing the work does not guarantee a payout.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:37.120Z",
-    "registrations": 375,
-    "location": "Online",
+    "updatedAt": "2026-12-08T16:37:42.546Z",
     "agentAccess": "HUMAN_ONLY",
-    "aiFit": 42,
+    "sponsorVerified": false,
+    "featured": false,
+    "aiFit": 50,
     "score": 54,
     "rating": "C",
     "agentReadiness": 0,
     "scoreBreakdown": {
-      "aiFit": 42,
-      "payoutConfidence": 90,
-      "competition": 10,
-      "clarity": 65,
+      "aiFit": 50,
+      "payoutConfidence": 66,
+      "competition": 35,
+      "clarity": 55,
       "urgency": 78
     }
   },
@@ -2270,13 +2262,13 @@
     "url": "https://redditgameofday2026.devpost.com/",
     "reward": 35000,
     "rewardNote": "USD · prize pool",
-    "competition": 4834,
+    "competition": 5128,
     "hours": [
       24,
       80
     ],
-    "deadlineHours": 24,
-    "deadlineLabel": "1 day left",
+    "deadlineHours": 9,
+    "deadlineLabel": "about 9 hours left",
     "tags": [
       "Beginner Friendly",
       "Gaming"
@@ -2293,8 +2285,8 @@
     ],
     "risk": "High registration count. Prize distribution, eligibility and judging rules should be reviewed before committing.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:36.908Z",
-    "registrations": 4834,
+    "updatedAt": "2026-12-08T16:37:41.666Z",
+    "registrations": 5128,
     "location": "Online",
     "agentAccess": "HUMAN_ONLY",
     "aiFit": 42,
@@ -2310,6 +2302,109 @@
     }
   },
   {
+    "id": "devpost-31796",
+    "externalId": "31796",
+    "type": "hackathon",
+    "status": "active",
+    "source": "DEV",
+    "sourceName": "Devpost",
+    "sourceDetail": "SafeSpace",
+    "title": "SafeSpace Hacks - Judges Needed",
+    "url": "https://safespace-hacks.devpost.com/",
+    "reward": 280,
+    "rewardNote": "USD · prize pool",
+    "competition": 668,
+    "hours": [
+      24,
+      80
+    ],
+    "deadlineHours": 24,
+    "deadlineLabel": "1 day left",
+    "tags": [
+      "Beginner Friendly",
+      "Cybersecurity",
+      "Social Good"
+    ],
+    "funded": true,
+    "noKyc": false,
+    "security": "safe",
+    "verification": "Organizer rules + jury",
+    "description": "SafeSpace is running SafeSpace Hacks - Judges Needed. Oct 17 - Dec 09, 2026 Online",
+    "deliverables": [
+      "Working project",
+      "Public submission",
+      "Demo and project description"
+    ],
+    "risk": "Review eligibility, judging criteria and prize distribution on the original listing.",
+    "createdAt": null,
+    "updatedAt": "2026-12-08T16:37:41.787Z",
+    "registrations": 668,
+    "location": "Online",
+    "agentAccess": "HUMAN_ONLY",
+    "aiFit": 42,
+    "score": 53,
+    "rating": "C",
+    "agentReadiness": 0,
+    "scoreBreakdown": {
+      "aiFit": 42,
+      "payoutConfidence": 90,
+      "competition": 1,
+      "clarity": 65,
+      "urgency": 92
+    }
+  },
+  {
+    "id": "devpost-31797",
+    "externalId": "31797",
+    "type": "hackathon",
+    "status": "active",
+    "source": "DEV",
+    "sourceName": "Devpost",
+    "sourceDetail": "HackathonForEveryone",
+    "title": "Green Shift Hacks",
+    "url": "https://green-shift-hacks.devpost.com/",
+    "reward": 125,
+    "rewardNote": "USD · prize pool",
+    "competition": 389,
+    "hours": [
+      24,
+      80
+    ],
+    "deadlineHours": 48,
+    "deadlineLabel": "2 days left",
+    "tags": [
+      "Beginner Friendly",
+      "Social Good"
+    ],
+    "funded": true,
+    "noKyc": false,
+    "security": "safe",
+    "verification": "Organizer rules + jury",
+    "description": "HackathonForEveryone is running Green Shift Hacks. Oct 18 - Dec 10, 2026 Online",
+    "deliverables": [
+      "Working project",
+      "Public submission",
+      "Demo and project description"
+    ],
+    "risk": "Review eligibility, judging criteria and prize distribution on the original listing.",
+    "createdAt": null,
+    "updatedAt": "2026-12-08T16:37:41.887Z",
+    "registrations": 389,
+    "location": "Online",
+    "agentAccess": "HUMAN_ONLY",
+    "aiFit": 42,
+    "score": 53,
+    "rating": "C",
+    "agentReadiness": 0,
+    "scoreBreakdown": {
+      "aiFit": 42,
+      "payoutConfidence": 90,
+      "competition": 9,
+      "clarity": 65,
+      "urgency": 78
+    }
+  },
+  {
     "id": "github-4821398111",
     "externalId": "4821398111",
     "type": "bounty",
@@ -2321,7 +2416,7 @@
     "url": "https://github.com/iii123iii/Crystal-PDF/issues/3",
     "reward": 100,
     "rewardNote": "USD · listed reward",
-    "competition": 75,
+    "competition": 76,
     "hours": [
       2,
       8
@@ -2346,8 +2441,8 @@
     ],
     "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
     "createdAt": "2026-07-06T17:06:41Z",
-    "updatedAt": "2026-12-07T05:29:38Z",
-    "freshnessHours": 3696,
+    "updatedAt": "2026-12-08T12:26:35Z",
+    "freshnessHours": 3720,
     "agentAccess": "UNKNOWN",
     "aiFit": 58,
     "score": 53,
@@ -2362,58 +2457,6 @@
     }
   },
   {
-    "id": "devpost-31796",
-    "externalId": "31796",
-    "type": "hackathon",
-    "status": "active",
-    "source": "DEV",
-    "sourceName": "Devpost",
-    "sourceDetail": "SafeSpace",
-    "title": "SafeSpace Hacks - Judges Needed",
-    "url": "https://safespace-hacks.devpost.com/",
-    "reward": 280,
-    "rewardNote": "USD · prize pool",
-    "competition": 649,
-    "hours": [
-      24,
-      80
-    ],
-    "deadlineHours": 48,
-    "deadlineLabel": "2 days left",
-    "tags": [
-      "Beginner Friendly",
-      "Cybersecurity",
-      "Social Good"
-    ],
-    "funded": true,
-    "noKyc": false,
-    "security": "safe",
-    "verification": "Organizer rules + jury",
-    "description": "SafeSpace is running SafeSpace Hacks - Judges Needed. Oct 17 - Dec 09, 2026 Online",
-    "deliverables": [
-      "Working project",
-      "Public submission",
-      "Demo and project description"
-    ],
-    "risk": "Review eligibility, judging criteria and prize distribution on the original listing.",
-    "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:37.012Z",
-    "registrations": 649,
-    "location": "Online",
-    "agentAccess": "HUMAN_ONLY",
-    "aiFit": 42,
-    "score": 52,
-    "rating": "C",
-    "agentReadiness": 0,
-    "scoreBreakdown": {
-      "aiFit": 42,
-      "payoutConfidence": 90,
-      "competition": 2,
-      "clarity": 65,
-      "urgency": 78
-    }
-  },
-  {
     "id": "devpost-31795",
     "externalId": "31795",
     "type": "hackathon",
@@ -2425,13 +2468,13 @@
     "url": "https://accessed-hacks.devpost.com/",
     "reward": 225,
     "rewardNote": "USD · prize pool",
-    "competition": 411,
+    "competition": 422,
     "hours": [
       24,
       80
     ],
-    "deadlineHours": 312,
-    "deadlineLabel": "13 days left",
+    "deadlineHours": 288,
+    "deadlineLabel": "12 days left",
     "tags": [
       "Beginner Friendly",
       "Education",
@@ -2449,8 +2492,8 @@
     ],
     "risk": "Review eligibility, judging criteria and prize distribution on the original listing.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:37.120Z",
-    "registrations": 411,
+    "updatedAt": "2026-12-08T16:37:41.887Z",
+    "registrations": 422,
     "location": "Online",
     "agentAccess": "HUMAN_ONLY",
     "aiFit": 42,
@@ -2460,7 +2503,7 @@
     "scoreBreakdown": {
       "aiFit": 42,
       "payoutConfidence": 90,
-      "competition": 9,
+      "competition": 8,
       "clarity": 65,
       "urgency": 62
     }
@@ -2521,54 +2564,53 @@
     }
   },
   {
-    "id": "superteam-f8748828-ed71-465b-bb2e-22f4be23715d",
-    "externalId": "f8748828-ed71-465b-bb2e-22f4be23715d",
+    "id": "github-2959305187",
+    "externalId": "2959305187",
     "type": "bounty",
     "status": "active",
-    "source": "ST",
-    "sourceName": "Superteam",
-    "sourceDetail": "CapsGame",
-    "title": "Publish CapsGame Review for Solana Audience (Video or X Thread)",
-    "url": "https://superteam.fun/earn/listing/publish-capsgame-review-for-solana-audience-video-or-x-thread",
-    "reward": 500,
-    "rewardNote": "USDC · fixed",
-    "competition": 310,
+    "source": "GH",
+    "sourceName": "GitHub",
+    "sourceDetail": "microg/GmsCore",
+    "title": "[BOUNTY] WearOS Support [$2340]",
+    "url": "https://github.com/microg/GmsCore/issues/2843",
+    "reward": 2340,
+    "rewardNote": "USD · listed reward",
+    "competition": 206,
     "hours": [
-      3,
-      12
+      16,
+      40
     ],
-    "deadlineHours": 0,
-    "deadlineLabel": "0h",
+    "deadlineHours": null,
+    "deadlineLabel": "Open",
     "tags": [
-      "Content",
-      "USDC"
+      "enhancement",
+      "bounty"
     ],
     "funded": false,
-    "noKyc": false,
+    "noKyc": true,
     "security": "safe",
-    "verification": "Platform listing",
-    "description": "CapsGame is offering 500 USDC for “Publish CapsGame Review for Solana Audience (Video or X Thread)”.",
+    "verification": "Maintainer review",
+    "description": "BOUNTYHUB LINK (https://www.bountyhub.dev/en/bounty/view/27a47575-ef9f-49d3-9685-c056d6825f9d) Is your feature request related to a problem? Please describe. WearOS devices do not work with MicroG Describe the solution you'd like MicroG framework needed to pair modern, current-gen WearOS devices and get basic functionality - echo phone notifications, provide media controls, run WearOS apps, etc. Additional context Th",
     "deliverables": [
-      "Follow the original brief",
-      "Submit through Superteam Earn",
-      "Meet the published deadline"
+      "Accepted pull request",
+      "Maintainer approval",
+      "Passing repository checks"
     ],
-    "risk": "Human participation only. This is a competitive bounty: completing the work does not guarantee a payout.",
-    "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:37.879Z",
-    "agentAccess": "HUMAN_ONLY",
-    "sponsorVerified": false,
-    "featured": false,
-    "aiFit": 50,
+    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
+    "createdAt": "2025-03-31T02:15:48Z",
+    "updatedAt": "2026-12-08T11:06:13Z",
+    "freshnessHours": 14822,
+    "agentAccess": "UNKNOWN",
+    "aiFit": 58,
     "score": 51,
     "rating": "C",
     "agentReadiness": 0,
     "scoreBreakdown": {
-      "aiFit": 50,
-      "payoutConfidence": 66,
-      "competition": 13,
-      "clarity": 55,
-      "urgency": 92
+      "aiFit": 58,
+      "payoutConfidence": 58,
+      "competition": 19,
+      "clarity": 67,
+      "urgency": 55
     }
   },
   {
@@ -2583,13 +2625,13 @@
     "url": "https://silicon-valley-buildathon.devpost.com/",
     "reward": 500,
     "rewardNote": "USD · prize pool",
-    "competition": 462,
+    "competition": 482,
     "hours": [
       24,
       80
     ],
-    "deadlineHours": 216,
-    "deadlineLabel": "9 days left",
+    "deadlineHours": 192,
+    "deadlineLabel": "8 days left",
     "tags": [
       "Open Ended",
       "Beginner Friendly",
@@ -2607,8 +2649,8 @@
     ],
     "risk": "Review eligibility, judging criteria and prize distribution on the original listing.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:37.120Z",
-    "registrations": 462,
+    "updatedAt": "2026-12-08T16:37:41.887Z",
+    "registrations": 482,
     "location": "Online",
     "agentAccess": "HUMAN_ONLY",
     "aiFit": 42,
@@ -2618,160 +2660,9 @@
     "scoreBreakdown": {
       "aiFit": 42,
       "payoutConfidence": 90,
-      "competition": 7,
+      "competition": 6,
       "clarity": 65,
       "urgency": 62
-    }
-  },
-  {
-    "id": "github-4148310877",
-    "externalId": "4148310877",
-    "type": "bounty",
-    "status": "active",
-    "source": "GH",
-    "sourceName": "GitHub",
-    "sourceDetail": "claude-builders-bounty/claude-builders-bounty",
-    "title": "[BOUNTY $200] WORKFLOW: n8n + Claude Code — automated weekly dev summary",
-    "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5",
-    "reward": 200,
-    "rewardNote": "USD · listed reward",
-    "competition": 1296,
-    "hours": [
-      2,
-      8
-    ],
-    "deadlineHours": null,
-    "deadlineLabel": "Open",
-    "tags": [
-      "bounty",
-      "workflow"
-    ],
-    "funded": false,
-    "noKyc": true,
-    "security": "safe",
-    "verification": "Maintainer review",
-    "description": "💰 Bounty: $200 — powered by Opire (https://opire.dev) Description Create a complete n8n workflow that automatically generates a weekly narrative summary of a GitHub repo's activity, using the Claude API. Acceptance Criteria - Exportable n8n workflow (importable .json file) - Trigger: weekly cron (e.g., Friday at 5pm) - Fetches from GitHub API: commits, closed issues, merged PRs for the week - Calls Claude API ( clau",
-    "deliverables": [
-      "Accepted pull request",
-      "Maintainer approval",
-      "Passing repository checks"
-    ],
-    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
-    "createdAt": "2026-03-27T00:55:44Z",
-    "updatedAt": "2026-12-07T15:39:34Z",
-    "freshnessHours": 6136,
-    "agentAccess": "UNKNOWN",
-    "aiFit": 66,
-    "score": 51,
-    "rating": "C",
-    "agentReadiness": 0,
-    "scoreBreakdown": {
-      "aiFit": 66,
-      "payoutConfidence": 58,
-      "competition": 0,
-      "clarity": 77,
-      "urgency": 55
-    }
-  },
-  {
-    "id": "github-4148310747",
-    "externalId": "4148310747",
-    "type": "bounty",
-    "status": "active",
-    "source": "GH",
-    "sourceName": "GitHub",
-    "sourceDetail": "claude-builders-bounty/claude-builders-bounty",
-    "title": "[BOUNTY $150] AGENT: Claude Code sub-agent that reviews a PR and posts a structured comment",
-    "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/4",
-    "reward": 150,
-    "rewardNote": "USD · listed reward",
-    "competition": 1658,
-    "hours": [
-      2,
-      8
-    ],
-    "deadlineHours": null,
-    "deadlineLabel": "Open",
-    "tags": [
-      "bounty",
-      "agent"
-    ],
-    "funded": false,
-    "noKyc": true,
-    "security": "safe",
-    "verification": "Maintainer review",
-    "description": "💰 Bounty: $150 — powered by Opire (https://opire.dev) Description Create a Claude Code agent that takes a PR diff as input, analyzes it, and returns a structured Markdown review comment. Acceptance Criteria - Works via CLI: claude-review --pr https://github.com/owner/repo/pull/123 - OR via GitHub Action (include the workflow YAML) - Structured Markdown output with: - Summary of changes (2–3 sentences) - Identified r",
-    "deliverables": [
-      "Accepted pull request",
-      "Maintainer approval",
-      "Passing repository checks"
-    ],
-    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
-    "createdAt": "2026-03-27T00:55:42Z",
-    "updatedAt": "2026-12-07T15:39:11Z",
-    "freshnessHours": 6136,
-    "agentAccess": "UNKNOWN",
-    "aiFit": 66,
-    "score": 51,
-    "rating": "C",
-    "agentReadiness": 0,
-    "scoreBreakdown": {
-      "aiFit": 66,
-      "payoutConfidence": 58,
-      "competition": 0,
-      "clarity": 77,
-      "urgency": 55
-    }
-  },
-  {
-    "id": "github-4148310577",
-    "externalId": "4148310577",
-    "type": "bounty",
-    "status": "active",
-    "source": "GH",
-    "sourceName": "GitHub",
-    "sourceDetail": "claude-builders-bounty/claude-builders-bounty",
-    "title": "[BOUNTY $100] HOOK: Pre-tool-use hook that blocks destructive bash commands",
-    "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/3",
-    "reward": 100,
-    "rewardNote": "USD · listed reward",
-    "competition": 1910,
-    "hours": [
-      2,
-      8
-    ],
-    "deadlineHours": null,
-    "deadlineLabel": "Open",
-    "tags": [
-      "bounty",
-      "hook",
-      "security"
-    ],
-    "funded": false,
-    "noKyc": true,
-    "security": "safe",
-    "verification": "Maintainer review",
-    "description": "💰 Bounty: $100 — powered by Opire (https://opire.dev) Description Create a Claude Code pre-tool-use hook in Python or bash that intercepts dangerous bash commands before they are executed. Acceptance Criteria - Hook follows Claude Code hooks format ( ~/.claude/hooks/ ) - Blocks these patterns: rm -rf , DROP TABLE , git push --force , TRUNCATE , DELETE FROM without a WHERE clause - Logs every blocked attempt to ~/.cl",
-    "deliverables": [
-      "Accepted pull request",
-      "Maintainer approval",
-      "Passing repository checks"
-    ],
-    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
-    "createdAt": "2026-03-27T00:55:40Z",
-    "updatedAt": "2026-12-07T15:38:54Z",
-    "freshnessHours": 6136,
-    "agentAccess": "UNKNOWN",
-    "aiFit": 66,
-    "score": 51,
-    "rating": "C",
-    "agentReadiness": 0,
-    "scoreBreakdown": {
-      "aiFit": 66,
-      "payoutConfidence": 58,
-      "competition": 0,
-      "clarity": 77,
-      "urgency": 55
     }
   },
   {
@@ -2896,13 +2787,13 @@
     "url": "https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1",
     "reward": 5000,
     "rewardNote": "USDC · fixed",
-    "competition": 94,
+    "competition": 97,
     "hours": [
       16,
       50
     ],
-    "deadlineHours": 845,
-    "deadlineLabel": "35d 5h",
+    "deadlineHours": 821,
+    "deadlineLabel": "34d 5h",
     "tags": [
       "Development",
       "Design",
@@ -2920,7 +2811,7 @@
     ],
     "risk": "Human participation only. This is a competitive bounty: completing the work does not guarantee a payout.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:37.879Z",
+    "updatedAt": "2026-12-08T16:37:42.546Z",
     "agentAccess": "HUMAN_ONLY",
     "sponsorVerified": false,
     "featured": true,
@@ -2931,60 +2822,9 @@
     "scoreBreakdown": {
       "aiFit": 50,
       "payoutConfidence": 66,
-      "competition": 31,
+      "competition": 30,
       "clarity": 55,
       "urgency": 42
-    }
-  },
-  {
-    "id": "superteam-b9bb7618-20a9-4df8-ac79-4f26be59709e",
-    "externalId": "b9bb7618-20a9-4df8-ac79-4f26be59709e",
-    "type": "bounty",
-    "status": "active",
-    "source": "ST",
-    "sourceName": "Superteam",
-    "sourceDetail": "Raenest",
-    "title": "The Raenest Global Bounty - Writing, Video & Animation Bounty",
-    "url": "https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation",
-    "reward": 13000,
-    "rewardNote": "USDC · fixed",
-    "competition": 500,
-    "hours": [
-      16,
-      50
-    ],
-    "deadlineHours": 150,
-    "deadlineLabel": "6d 6h",
-    "tags": [
-      "Content",
-      "USDC"
-    ],
-    "funded": false,
-    "noKyc": false,
-    "security": "safe",
-    "verification": "Platform listing",
-    "description": "Raenest is offering 13000 USDC for “The Raenest Global Bounty - Writing, Video & Animation Bounty”.",
-    "deliverables": [
-      "Follow the original brief",
-      "Submit through Superteam Earn",
-      "Meet the published deadline"
-    ],
-    "risk": "Human participation only. This is a competitive bounty: completing the work does not guarantee a payout.",
-    "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:37.879Z",
-    "agentAccess": "HUMAN_ONLY",
-    "sponsorVerified": false,
-    "featured": true,
-    "aiFit": 50,
-    "score": 49,
-    "rating": "D",
-    "agentReadiness": 0,
-    "scoreBreakdown": {
-      "aiFit": 50,
-      "payoutConfidence": 66,
-      "competition": 6,
-      "clarity": 55,
-      "urgency": 78
     }
   },
   {
@@ -2999,13 +2839,13 @@
     "url": "https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1",
     "reward": 250,
     "rewardNote": "USDC · fixed",
-    "competition": 1040,
+    "competition": 1073,
     "hours": [
       3,
       12
     ],
-    "deadlineHours": 174,
-    "deadlineLabel": "7d 6h",
+    "deadlineHours": 150,
+    "deadlineLabel": "6d 6h",
     "tags": [
       "Content",
       "AI",
@@ -3023,121 +2863,71 @@
     ],
     "risk": "Human participation only. This is a competitive bounty: completing the work does not guarantee a payout.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:37.879Z",
+    "updatedAt": "2026-12-08T16:37:42.546Z",
     "agentAccess": "HUMAN_ONLY",
     "sponsorVerified": false,
     "featured": false,
     "aiFit": 58,
-    "score": 49,
-    "rating": "D",
+    "score": 50,
+    "rating": "C",
     "agentReadiness": 0,
     "scoreBreakdown": {
       "aiFit": 58,
       "payoutConfidence": 66,
       "competition": 0,
       "clarity": 55,
-      "urgency": 62
+      "urgency": 78
     }
   },
   {
-    "id": "github-4148310390",
-    "externalId": "4148310390",
+    "id": "superteam-b9bb7618-20a9-4df8-ac79-4f26be59709e",
+    "externalId": "b9bb7618-20a9-4df8-ac79-4f26be59709e",
     "type": "bounty",
     "status": "active",
-    "source": "GH",
-    "sourceName": "GitHub",
-    "sourceDetail": "claude-builders-bounty/claude-builders-bounty",
-    "title": "[BOUNTY $75] TEMPLATE: CLAUDE.md for a Next.js + SQLite SaaS project",
-    "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/2",
-    "reward": 75,
-    "rewardNote": "USD · listed reward",
-    "competition": 1630,
+    "source": "ST",
+    "sourceName": "Superteam",
+    "sourceDetail": "Raenest",
+    "title": "The Raenest Global Bounty - Writing, Video & Animation Bounty",
+    "url": "https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation",
+    "reward": 13000,
+    "rewardNote": "USDC · fixed",
+    "competition": 524,
     "hours": [
-      2,
-      8
+      16,
+      50
     ],
-    "deadlineHours": null,
-    "deadlineLabel": "Open",
+    "deadlineHours": 126,
+    "deadlineLabel": "5d 6h",
     "tags": [
-      "bounty",
-      "template"
+      "Content",
+      "USDC"
     ],
     "funded": false,
-    "noKyc": true,
+    "noKyc": false,
     "security": "safe",
-    "verification": "Maintainer review",
-    "description": "💰 Bounty: $75 — powered by Opire (https://opire.dev) Description Create an opinionated, production-ready CLAUDE.md for a typical SaaS project built with Next.js 15 App Router and SQLite (better-sqlite3 or Turso). Acceptance Criteria - Covers: project structure, naming conventions, DB migration rules - Includes: dev commands, patterns to follow, anti-patterns to avoid - Opinionated — not generic. Every rule has a rea",
+    "verification": "Platform listing",
+    "description": "Raenest is offering 13000 USDC for “The Raenest Global Bounty - Writing, Video & Animation Bounty”.",
     "deliverables": [
-      "Accepted pull request",
-      "Maintainer approval",
-      "Passing repository checks"
+      "Follow the original brief",
+      "Submit through Superteam Earn",
+      "Meet the published deadline"
     ],
-    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
-    "createdAt": "2026-03-27T00:55:38Z",
-    "updatedAt": "2026-12-07T15:38:39Z",
-    "freshnessHours": 6136,
-    "agentAccess": "UNKNOWN",
-    "aiFit": 58,
+    "risk": "Human participation only. This is a competitive bounty: completing the work does not guarantee a payout.",
+    "createdAt": null,
+    "updatedAt": "2026-12-08T16:37:42.546Z",
+    "agentAccess": "HUMAN_ONLY",
+    "sponsorVerified": false,
+    "featured": true,
+    "aiFit": 50,
     "score": 48,
     "rating": "D",
     "agentReadiness": 0,
     "scoreBreakdown": {
-      "aiFit": 58,
-      "payoutConfidence": 58,
-      "competition": 0,
-      "clarity": 77,
-      "urgency": 55
-    }
-  },
-  {
-    "id": "github-4148310244",
-    "externalId": "4148310244",
-    "type": "bounty",
-    "status": "active",
-    "source": "GH",
-    "sourceName": "GitHub",
-    "sourceDetail": "claude-builders-bounty/claude-builders-bounty",
-    "title": "[BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history",
-    "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1",
-    "reward": 50,
-    "rewardNote": "USD · listed reward",
-    "competition": 2436,
-    "hours": [
-      2,
-      8
-    ],
-    "deadlineHours": null,
-    "deadlineLabel": "Open",
-    "tags": [
-      "bounty",
-      "skill",
-      "good first issue"
-    ],
-    "funded": false,
-    "noKyc": true,
-    "security": "safe",
-    "verification": "Maintainer review",
-    "description": "💰 Bounty: $50 — powered by Opire (https://opire.dev) Description Create a Claude Code skill ( SKILL.md ) or a bash script that automatically generates a structured CHANGELOG.md from a project's git history. Acceptance Criteria - Works via /generate-changelog command or bash changelog.sh - Fetches commits since the last git tag - Auto-categorizes into: Added / Fixed / Changed / Removed - Outputs a properly formatted ",
-    "deliverables": [
-      "Accepted pull request",
-      "Maintainer approval",
-      "Passing repository checks"
-    ],
-    "risk": "Confirm that the reward is still available before starting. Check for competing pull requests and recent maintainer activity.",
-    "createdAt": "2026-03-27T00:55:36Z",
-    "updatedAt": "2026-12-07T16:54:21Z",
-    "freshnessHours": 6136,
-    "agentAccess": "UNKNOWN",
-    "aiFit": 58,
-    "score": 48,
-    "rating": "D",
-    "agentReadiness": 0,
-    "scoreBreakdown": {
-      "aiFit": 58,
-      "payoutConfidence": 58,
-      "competition": 0,
-      "clarity": 77,
-      "urgency": 55
+      "aiFit": 50,
+      "payoutConfidence": 66,
+      "competition": 5,
+      "clarity": 55,
+      "urgency": 78
     }
   },
   {
@@ -3152,13 +2942,13 @@
     "url": "https://relate.devpost.com/",
     "reward": 0,
     "rewardNote": "Prizes · see listing",
-    "competition": 1511,
+    "competition": 1628,
     "hours": [
       24,
       80
     ],
-    "deadlineHours": 96,
-    "deadlineLabel": "4 days left",
+    "deadlineHours": 72,
+    "deadlineLabel": "3 days left",
     "tags": [
       "Databases",
       "Machine Learning/AI",
@@ -3176,8 +2966,8 @@
     ],
     "risk": "High registration count. Prize distribution, eligibility and judging rules should be reviewed before committing.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:36.908Z",
-    "registrations": 1511,
+    "updatedAt": "2026-12-08T16:37:41.666Z",
+    "registrations": 1628,
     "location": "Online",
     "agentAccess": "HUMAN_ONLY",
     "aiFit": 66,
@@ -3204,7 +2994,7 @@
     "url": "https://syntax-summit.devpost.com/",
     "reward": 0,
     "rewardNote": "Prizes · see listing",
-    "competition": 504,
+    "competition": 512,
     "hours": [
       24,
       80
@@ -3228,8 +3018,8 @@
     ],
     "risk": "Review eligibility, judging criteria and prize distribution on the original listing.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:37.120Z",
-    "registrations": 504,
+    "updatedAt": "2026-12-08T16:37:41.887Z",
+    "registrations": 512,
     "location": "Online",
     "agentAccess": "HUMAN_ONLY",
     "aiFit": 66,
@@ -3245,6 +3035,58 @@
     }
   },
   {
+    "id": "devpost-31907",
+    "externalId": "31907",
+    "type": "hackathon",
+    "status": "active",
+    "source": "DEV",
+    "sourceName": "Devpost",
+    "sourceDetail": "Yasir Insights",
+    "title": "Build Your First AI App",
+    "url": "https://build-your-first-ai-app.devpost.com/",
+    "reward": 0,
+    "rewardNote": "Prizes · see listing",
+    "competition": 1054,
+    "hours": [
+      24,
+      80
+    ],
+    "deadlineHours": 24,
+    "deadlineLabel": "1 day left",
+    "tags": [
+      "Education",
+      "Machine Learning/AI",
+      "Web"
+    ],
+    "funded": false,
+    "noKyc": false,
+    "security": "safe",
+    "verification": "Organizer rules + jury",
+    "description": "Yasir Insights is running Build Your First AI App. Oct 27 - Dec 09, 2026 Online",
+    "deliverables": [
+      "Working project",
+      "Public submission",
+      "Demo and project description"
+    ],
+    "risk": "High registration count. Prize distribution, eligibility and judging rules should be reviewed before committing.",
+    "createdAt": null,
+    "updatedAt": "2026-12-08T16:37:41.787Z",
+    "registrations": 1054,
+    "location": "Online",
+    "agentAccess": "HUMAN_ONLY",
+    "aiFit": 58,
+    "score": 46,
+    "rating": "D",
+    "agentReadiness": 0,
+    "scoreBreakdown": {
+      "aiFit": 58,
+      "payoutConfidence": 40,
+      "competition": 0,
+      "clarity": 65,
+      "urgency": 92
+    }
+  },
+  {
     "id": "devpost-31905",
     "externalId": "31905",
     "type": "hackathon",
@@ -3256,7 +3098,7 @@
     "url": "https://teens-in-ai.devpost.com/",
     "reward": 0,
     "rewardNote": "Prizes · see listing",
-    "competition": 318,
+    "competition": 341,
     "hours": [
       24,
       80
@@ -3280,8 +3122,8 @@
     ],
     "risk": "Review eligibility, judging criteria and prize distribution on the original listing.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:37.120Z",
-    "registrations": 318,
+    "updatedAt": "2026-12-08T16:37:41.887Z",
+    "registrations": 341,
     "location": "Online",
     "agentAccess": "HUMAN_ONLY",
     "aiFit": 58,
@@ -3291,61 +3133,9 @@
     "scoreBreakdown": {
       "aiFit": 58,
       "payoutConfidence": 40,
-      "competition": 12,
+      "competition": 11,
       "clarity": 65,
       "urgency": 55
-    }
-  },
-  {
-    "id": "devpost-31907",
-    "externalId": "31907",
-    "type": "hackathon",
-    "status": "active",
-    "source": "DEV",
-    "sourceName": "Devpost",
-    "sourceDetail": "Yasir Insights",
-    "title": "Build Your First AI App",
-    "url": "https://build-your-first-ai-app.devpost.com/",
-    "reward": 0,
-    "rewardNote": "Prizes · see listing",
-    "competition": 1034,
-    "hours": [
-      24,
-      80
-    ],
-    "deadlineHours": 48,
-    "deadlineLabel": "2 days left",
-    "tags": [
-      "Education",
-      "Machine Learning/AI",
-      "Web"
-    ],
-    "funded": false,
-    "noKyc": false,
-    "security": "safe",
-    "verification": "Organizer rules + jury",
-    "description": "Yasir Insights is running Build Your First AI App. Oct 27 - Dec 09, 2026 Online",
-    "deliverables": [
-      "Working project",
-      "Public submission",
-      "Demo and project description"
-    ],
-    "risk": "High registration count. Prize distribution, eligibility and judging rules should be reviewed before committing.",
-    "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:37.012Z",
-    "registrations": 1034,
-    "location": "Online",
-    "agentAccess": "HUMAN_ONLY",
-    "aiFit": 58,
-    "score": 45,
-    "rating": "D",
-    "agentReadiness": 0,
-    "scoreBreakdown": {
-      "aiFit": 58,
-      "payoutConfidence": 40,
-      "competition": 0,
-      "clarity": 65,
-      "urgency": 78
     }
   },
   {
@@ -3360,13 +3150,13 @@
     "url": "https://ml-build-challenge-4.devpost.com/",
     "reward": 0,
     "rewardNote": "Prizes · see listing",
-    "competition": 489,
+    "competition": 509,
     "hours": [
       24,
       80
     ],
-    "deadlineHours": 216,
-    "deadlineLabel": "9 days left",
+    "deadlineHours": 192,
+    "deadlineLabel": "8 days left",
     "tags": [
       "Beginner Friendly",
       "Machine Learning/AI",
@@ -3384,8 +3174,8 @@
     ],
     "risk": "Review eligibility, judging criteria and prize distribution on the original listing.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:37.120Z",
-    "registrations": 489,
+    "updatedAt": "2026-12-08T16:37:41.887Z",
+    "registrations": 509,
     "location": "Online",
     "agentAccess": "HUMAN_ONLY",
     "aiFit": 58,
@@ -3395,7 +3185,7 @@
     "scoreBreakdown": {
       "aiFit": 58,
       "payoutConfidence": 40,
-      "competition": 6,
+      "competition": 5,
       "clarity": 65,
       "urgency": 62
     }
@@ -3412,7 +3202,7 @@
     "url": "https://code-for-humanity.devpost.com/",
     "reward": 0,
     "rewardNote": "Prizes · see listing",
-    "competition": 1133,
+    "competition": 1141,
     "hours": [
       24,
       80
@@ -3436,8 +3226,8 @@
     ],
     "risk": "High registration count. Prize distribution, eligibility and judging rules should be reviewed before committing.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:37.012Z",
-    "registrations": 1133,
+    "updatedAt": "2026-12-08T16:37:41.787Z",
+    "registrations": 1141,
     "location": "Online",
     "agentAccess": "HUMAN_ONLY",
     "aiFit": 58,
@@ -3453,6 +3243,58 @@
     }
   },
   {
+    "id": "devpost-32072",
+    "externalId": "32072",
+    "type": "hackathon",
+    "status": "active",
+    "source": "DEV",
+    "sourceName": "Devpost",
+    "sourceDetail": "Girls Who Code",
+    "title": "InnovateHER Hackathon: Girls Who Code",
+    "url": "https://hackathon-girls-who-code.devpost.com/",
+    "reward": 0,
+    "rewardNote": "Prizes · see listing",
+    "competition": 328,
+    "hours": [
+      24,
+      80
+    ],
+    "deadlineHours": 120,
+    "deadlineLabel": "5 days left",
+    "tags": [
+      "Beginner Friendly",
+      "Open Ended",
+      "Social Good"
+    ],
+    "funded": false,
+    "noKyc": false,
+    "security": "safe",
+    "verification": "Organizer rules + jury",
+    "description": "Girls Who Code is running InnovateHER Hackathon: Girls Who Code. Nov 10 - Dec 13, 2026 Online",
+    "deliverables": [
+      "Working project",
+      "Public submission",
+      "Demo and project description"
+    ],
+    "risk": "Review eligibility, judging criteria and prize distribution on the original listing.",
+    "createdAt": null,
+    "updatedAt": "2026-12-08T16:37:41.887Z",
+    "registrations": 328,
+    "location": "Online",
+    "agentAccess": "HUMAN_ONLY",
+    "aiFit": 42,
+    "score": 41,
+    "rating": "D",
+    "agentReadiness": 0,
+    "scoreBreakdown": {
+      "aiFit": 42,
+      "payoutConfidence": 40,
+      "competition": 12,
+      "clarity": 65,
+      "urgency": 78
+    }
+  },
+  {
     "id": "devpost-31108",
     "externalId": "31108",
     "type": "hackathon",
@@ -3464,13 +3306,13 @@
     "url": "https://innovart2027.devpost.com/",
     "reward": 0,
     "rewardNote": "Prizes · see listing",
-    "competition": 440,
+    "competition": 443,
     "hours": [
       24,
       80
     ],
-    "deadlineHours": 624,
-    "deadlineLabel": "26 days left",
+    "deadlineHours": 600,
+    "deadlineLabel": "25 days left",
     "tags": [
       "Music/Art",
       "Beginner Friendly",
@@ -3488,8 +3330,8 @@
     ],
     "risk": "Review eligibility, judging criteria and prize distribution on the original listing.",
     "createdAt": null,
-    "updatedAt": "2026-12-07T16:55:37.120Z",
-    "registrations": 440,
+    "updatedAt": "2026-12-08T16:37:41.887Z",
+    "registrations": 443,
     "location": "Online",
     "agentAccess": "HUMAN_ONLY",
     "aiFit": 42,
